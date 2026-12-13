@@ -7,462 +7,8 @@ X-WR-TIMEZONE:Europe/Paris
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
-UID:0a3c9c3ca67469ddad7286cf663c9343dfabb9ef@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T160000Z
-DTEND:20261212T182500Z
-SUMMARY:Football · Paris-SG / Paris FC (DAZN 1)
-DESCRIPTION:Football. Ligue 1 McDonald's 14e  journée . — Diffusion d'un
-  match de Ligue 1\, championnat de football opposant dix-huit clubs profes
- sionnels français. Le championnat de France de football de 1re division e
- st appelé D1 de 1972 à 2002\, puis il devient la Ligue 1. De 2017 à 202
- 0\, il s'appelle Ligue 1 Conforama pour des raisons
-LOCATION:DAZN 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:eabd31b1bebac3f7cb91eedfa1adc141ee83489b@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T162000Z
-DTEND:20261212T181500Z
-SUMMARY:Handball · Handball : Euro féminin | Hongrie / Roumanie (beIN SPO
- RTS MAX 10)
-DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
-LOCATION:beIN SPORTS MAX 10
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:17fe561516d97fa7b51d0bb2c1f258363c56f609@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T172400Z
-DTEND:20261212T193000Z
-SUMMARY:Rugby · Rugby : Challenge Cup | Trévise / Lyon (beIN SPORTS MAX 5
- )
-DESCRIPTION:Retransmission d'un match de Challenge Cup de rugby à XV.
-LOCATION:beIN SPORTS MAX 5
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0a652b7f6c949adfe2f7a910f258c6b752e3711d@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T172500Z
-DTEND:20261212T193600Z
-SUMMARY:Football · Football : Premier League | Manchester City / Chelsea (
- Canal+)
-DESCRIPTION:A l'Etihad Stadium\, Manchester City n'a pas le droit à l'erre
- ur pour maintenir la pression sur Arsenal en tête du championnat et conse
- rver sa place sur le podium face à la concurrence de Brighton et Liverpoo
- l. Les Citizens accueillent des Blues de Chelsea qui restent sur deux vic
-LOCATION:Canal+
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ade3ef521983d0365dd11760416262a57a408dd1@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T172500Z
-DTEND:20261212T192500Z
-SUMMARY:Football · Manchester City / Chelsea (Canal+ Live 1)
-DESCRIPTION:Football. Premier League. 15e journée. — Premier League. 15e
-  journée. Manchester City / Chelsea.
-LOCATION:Canal+ Live 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:4b672eab65a25298b6b765d7dc03c2ee38027626@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T172500Z
-DTEND:20261212T193000Z
-SUMMARY:Rugby · Rugby : Champions Cup | Leinster / Sale Sharks (beIN SPORT
- S MAX 9)
-DESCRIPTION:Retransmission d'un match de Champions Cup de rugby à XV.
-LOCATION:beIN SPORTS MAX 9
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:87ac7b2bb99492fc47b0cea67eda94e37179d20d@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T173000Z
-DTEND:20261212T193000Z
-SUMMARY:Rugby · Rugby : Champions Cup | Saracens / La Rochelle (beIN SPORT
- S 1)
-DESCRIPTION:Les Saracens reçoivent le Stade Rochelais\, au StoneX Stadium 
- de Londres\, pour le compte de la 2e journée du groupe 2 de la Champions 
- Cup. Battus d'entrée sur la pelouse du Connacht (45-36)\, sans ramener le
-  moindre point de bonus\, les Londoniens n'ont plus le droit à l'erreur 
- à do
-LOCATION:beIN SPORTS 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:dd74a22f1e62ed56e428810d4aafb352465345af@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T180000Z
-DTEND:20261212T194500Z
-SUMMARY:Handball · Handball : Daikin StarLigue | Nîmes / Toulouse (beIN S
- PORTS 3)
-DESCRIPTION:Retransmission d'un match de la Daikin StarLigue\, la plus haut
- e division du handball professionnel masculin en France.
-LOCATION:beIN SPORTS 3
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:52f0d2380fd2f0cb00d8fb8033078a0b2e8d54f8@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T185000Z
-DTEND:20261212T204500Z
-SUMMARY:Handball · Handball : Euro féminin | Danemark / Norvège (beIN SP
- ORTS MAX 8)
-DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
-LOCATION:beIN SPORTS MAX 8
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0807445f860d39980bcb9aae34401fb195a9b361@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T190000Z
-DTEND:20261212T210000Z
-SUMMARY:Football · Football : Ligue 2 BKT | Metz / Reims (beIN SPORTS 2)
-DESCRIPTION:Retransmission d'une rencontre disputée dans le cadre de la Li
- gue 2\, la deuxième division du championnat de football professionnel en 
- France.
-LOCATION:beIN SPORTS 2
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:785331fe4fd4f4b5fdc75072b9040aea0820c5fd@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T191000Z
-DTEND:20261212T230000Z
-SUMMARY:Fléchettes · Fléchettes : Championnat du monde PDC (La chaine l
- ’Équipe)
-DESCRIPTION:Le championnat du monde PDC\, considéré comme le championnat 
- du monde de référence des fléchettes\, réunit les meilleurs joueurs de
-  la planète à Londres\, du 11 décembre au 3 janvier. Plus d'une centain
- es de participants s'affronteront en matchs de set\, avec élimination dir
- ecte\, dan
-LOCATION:La chaine l’Équipe
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ddce172182859c0b572fabab8d562ec84ace0fed@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T193000Z
-DTEND:20261212T214500Z
-SUMMARY:MMA · MMA : PFL Africa (RMC Sport 1)
-DESCRIPTION:Les finales de la saison 2026 du PFL Africa se déroulent à la
-  BK Arena de Kigali\, au Rwanda. Trois ceintures de champion et une dotati
- on totale de 300 000 dollars sont en jeu. En poids mi-moyens (-77 kg)\, l'
- Angolais Shido Boris Esperança affronte le Nigérian David Samuel. En poi
- d
-LOCATION:RMC Sport 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:9314e92b2611cb69dee53bcfa7a1fdd51cdec486@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T195400Z
-DTEND:20261212T220000Z
-SUMMARY:Rugby · Rugby : Challenge Cup | Newcastle / Castres (beIN SPORTS M
- AX 5)
-DESCRIPTION:Retransmission d'un match de Challenge Cup de rugby à XV.
-LOCATION:beIN SPORTS MAX 5
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:685f892d49b3410c023b5f6f0755636a126d2d6c@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T195500Z
-DTEND:20261212T220000Z
-SUMMARY:Rugby · Rugby : Champions Cup | Bristol / Munster (beIN SPORTS MAX
-  6)
-DESCRIPTION:Retransmission d'un match de Champions Cup de rugby à XV.
-LOCATION:beIN SPORTS MAX 6
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:7f1b952eb67a79c51428bb6b8fdf32566ffbd08b@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T195500Z
-DTEND:20261212T220000Z
-SUMMARY:Rugby · Rugby : Champions Cup | Cardiff / Bath (beIN SPORTS MAX 7)
-DESCRIPTION:Retransmission d'un match de Champions Cup de rugby à XV.
-LOCATION:beIN SPORTS MAX 7
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2fd116d3924b64659a1f5c42c40d45b77aa5bbac@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T200000Z
-DTEND:20261212T220000Z
-SUMMARY:Rugby · Rugby : Challenge Cup | Toulon / Black Lion (beIN SPORTS 1
- )
-DESCRIPTION:Après sa victoire à Edimbourg lors de la 1re journée\, Toulo
- n reçoit Black Lion\, pour le compte de la 2e journée. Melvyn Jaminet et
-  ses coéquipiers enchaînent les bons résultats ces derniers temps\, et 
- comptent sur cette confiance pour surclasser un adversaire qui a perdu son
-  premi
-LOCATION:beIN SPORTS 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:68926217e6480aa904e2330606d69fad5bb66fd6@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T214500Z
-DTEND:20261212T231500Z
-SUMMARY:Handball · Handball : Euro féminin | Pays-Bas / France (beIN SPOR
- TS 3)
-DESCRIPTION:Avec trois victoires en autant de rencontres dans le groupe E\,
-  les Françaises se sont brillamment qualifiées pour le tour principal de
-  cet Euro féminin. Elles entament cette seconde phase face aux Pays-Bas\,
-  qui ont déjà connu la défaite au tour précédent.
-LOCATION:beIN SPORTS 3
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0624f2cf9a344aaf8ce8d5b7e249f967bd3e84f5@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T223000Z
-DTEND:20261213T003000Z
-SUMMARY:Basket-ball · Basket-ball : NBA | Miami Heat / Cleveland Cavaliers
-  (beIN SPORTS 1)
-DESCRIPTION:Diffusion d'un match de la NBA (National Basketball Association
- )\, la prestigieuse ligue américaine de basketball.
-LOCATION:beIN SPORTS 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:972a9982d229da44f37443aebe607e6b0bb54834@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T233800Z
-DTEND:20261212T234000Z
-SUMMARY:Football · Sommaire Premier League (Canal+ Premier League)
-DESCRIPTION:
-LOCATION:Canal+ Premier League
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:6c12f0a5350bef5320b74e918eeb7a350ae920a9@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261212T234000Z
-DTEND:20261213T000000Z
-SUMMARY:Football · Bournemouth / Hull City (Canal+ Premier League)
-DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
-  journée. Bournemouth / Hull City.
-LOCATION:Canal+ Premier League
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:526202fc69553e6af02b7c5a46996bba1b20025d@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T000000Z
-DTEND:20261213T020000Z
-SUMMARY:MMA · MMA : UFC (RMC Sport 1)
-DESCRIPTION:Diffusion de combats de MMA\, un sport extrême venu d'Outre-At
- lantique et fusion de plusieurs arts martiaux.
-LOCATION:RMC Sport 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b6eb9046de63ae92a4df74f656ec1c4b8b5dad00@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T000000Z
-DTEND:20261213T030000Z
-SUMMARY:Hockey sur glace · Hockey sur glace : NHL | Ottawa Senators / Edmo
- nton Oilers (beIN SPORTS MAX 4)
-DESCRIPTION:Retransmission d'un match de NHL\, la prestigieuse ligue nord-a
- méricaine de hockey sur glace.
-LOCATION:beIN SPORTS MAX 4
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:019d5c40defe6b9e4a65a75e341ce26e7e81dec2@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T003000Z
-DTEND:20261213T020000Z
-SUMMARY:Handball · Handball : Daikin StarLigue | Saran / Chartres (beIN SP
- ORTS 3)
-DESCRIPTION:Retransmission d'un match de la Daikin StarLigue\, la plus haut
- e division du handball professionnel masculin en France.
-LOCATION:beIN SPORTS 3
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f1e140260ba26b8b4627e1cdba935dfc0faeb2c1@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T013000Z
-DTEND:20261213T043000Z
-SUMMARY:Basket-ball · Miami Heat / New York Knicks (DAZN 2)
-DESCRIPTION:Basket-ball. NBA Saison régulière. — Diffusion d'un match d
- e NBA (National Basketball Association)\, la ligue américaine de basketba
- ll. Depuis 1946\, les parquets américains et canadiens voient s'affronter
-  des franchises de légende comme les Lakers\, les Bulls\, les Celtics ou 
- bien encore les Spurs. Des joueurs NBA sont
-LOCATION:DAZN 2
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:237c8d1305e294a6d150b50e8fc4aa3677be0b53@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T013000Z
-DTEND:20261213T041500Z
-SUMMARY:Basket-ball · Basket-ball : NBA | Miami Heat / New York Knicks (be
- IN SPORTS 1)
-DESCRIPTION:Diffusion d'un match de la NBA (National Basketball Association
- )\, la prestigieuse ligue américaine de basketball.
-LOCATION:beIN SPORTS 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:23d7b866bb4b0e2a1a87aa4bfcb36c16ebd60016@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T020000Z
-DTEND:20261213T050000Z
-SUMMARY:MMA · MMA : UFC | Charles Oliveira / Diego Lopes (RMC Sport 1)
-DESCRIPTION:Charles Oliveira et Diego Lopes s'affrontent en combat principa
- l de l'UFC 335\, à la T-Mobile Arena de Las Vegas\, pour la ceinture BMF 
- des poids légers. Ce choc 100 % brésilien prévu en cinq rounds met en j
- eu la ceinture symbolique BMF (Baddest Mother Fucker). Charles Oliveira r
- éa
-LOCATION:RMC Sport 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:babdcbde6360575d390cd5ece01fc50dcd577ea2@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T064600Z
-DTEND:20261213T080000Z
-SUMMARY:Football · Leeds / Ipswich Town (Canal+ Premier League)
-DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
-  journée. Leeds / Ipswich Town.
-LOCATION:Canal+ Premier League
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c5079037dbb736d3f66c01cfa4138a8eb140e01a@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T070000Z
-DTEND:20261213T083000Z
-SUMMARY:Handball · Handball : Euro féminin | Tour principal (beIN SPORTS 
- 3)
-DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
-LOCATION:beIN SPORTS 3
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:fb6ed0569da60b4082204768bb2070d5c73a11ea@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T073000Z
 DTEND:20261213T094500Z
 SUMMARY:Basket-ball · Houston Rockets / Los Angeles Lakers (DAZN 2)
@@ -479,29 +25,13 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:c8850259c697f2456d502861d4795c0a937ff25e@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:cc9a61aa01204f3f2ef37134c286d99566fe103f@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T083000Z
 DTEND:20261213T101200Z
-SUMMARY:Football · Manchester United / Coventry City (Canal+ Premier Leagu
- e)
-DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
-  journée. Manchester United / Coventry City.
-LOCATION:Canal+ Premier League
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b11327a7923286fb17490c44c06d1f67ba11d80d@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T101300Z
-DTEND:20261213T110000Z
-SUMMARY:Football · Football : Premier League (Canal+ Premier League)
-DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
-  journée.
+SUMMARY:Football · Ipswich Town / Newcastle (Canal+ Premier League)
+DESCRIPTION:Football. Premier League. 15e journée. — Premier League. 15e
+  journée. Ipswich Town / Newcastle.
 LOCATION:Canal+ Premier League
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -511,7 +41,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1bd0d153590fe4f64c057ddf3d3555db1250648a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T123500Z
 DTEND:20261213T150500Z
 SUMMARY:Rugby · Rugby : Challenge Cup | Vannes / Edimbourg (France 3)
@@ -529,7 +59,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4d28d3e99d708cb4bd3618ba930623e635433ea8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T125400Z
 DTEND:20261213T150000Z
 SUMMARY:Rugby · Rugby : Champions Cup | Exeter / Connacht (beIN SPORTS MAX
@@ -544,7 +74,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8913774f381796f687c10470b8329189297fd022@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T130000Z
 DTEND:20261213T150000Z
 SUMMARY:Rugby · Rugby : Challenge Cup | Vannes / Edimbourg (beIN SPORTS 3)
@@ -558,7 +88,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9db2b293aa5b56ae3d46c935ecb126cd11ba50d4@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T135500Z
 DTEND:20261213T160700Z
 SUMMARY:Football · Football : Premier League | Arsenal / Bournemouth (Cana
@@ -576,16 +106,28 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:1fc64b88c7812f3e7a7fa8df4e6e4b75e88cb366@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T135500Z
+DTEND:20261213T160000Z
+SUMMARY:Football · Arsenal / Bournemouth (Canal+ Live 1)
+DESCRIPTION:Football. Premier League. 15e journée. — Premier League. 15e
+  journée. Arsenal / Bournemouth.
+LOCATION:Canal+ Live 1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:8105edb98ac0647544618a57f68aa691b53c3c58@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T135500Z
 DTEND:20261213T155500Z
 SUMMARY:Football · Sunderland / Nottingham Forest (Canal+ Live 2)
-DESCRIPTION:Premier League - 15e journée — A découvrir les plus belles 
- affiches de la prestigieuse Premier League\, le championnat d'Angleterre d
- e football. C'est le championnat le plus regardé dans le monde. Cette com
- pétition professionnelle\, placée sous la supervision de la Fédération
-  anglaise de football\, a été fondée e
+DESCRIPTION:Football. Premier League. 15e journée. — Premier League. 15e
+  journée. Sunderland / Nottingham Forest.
 LOCATION:Canal+ Live 2
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -594,14 +136,14 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2e5880bab3727231af6379d7355b1b4f93ded5d4@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:c1ba9178ed42edd3314b9ab1009f0635e0be6b5f@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T135500Z
-DTEND:20261213T160200Z
-SUMMARY:Football · Newcastle United / Sunderland (Canal+ Premier League)
-DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
-  journée. Newcastle United / Sunderland.
-LOCATION:Canal+ Premier League
+DTEND:20261213T155500Z
+SUMMARY:Football · Brighton & Hove Albion / Everton (Canal+ Live 3)
+DESCRIPTION:Football. Premier League. 15e journée. — Premier League. 15e
+  journée. Brighton &amp\; Hove Albion / Everton.
+LOCATION:Canal+ Live 3
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -609,13 +151,14 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bc06971e90021619bf36a4ecef847a448e6140ba@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T150000Z
-DTEND:20261213T171500Z
-SUMMARY:Rugby · Rugby : Challenge Cup | Perpignan / Parme (beIN SPORTS 2)
-DESCRIPTION:Retransmission d'un match de Challenge Cup de rugby à XV.
-LOCATION:beIN SPORTS 2
+UID:091aee33c66da630a508ebd1e3d7c07b9d84a5e1@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T142000Z
+DTEND:20261213T161500Z
+SUMMARY:Handball · Handball : Euro féminin | Croatie / Pologne (beIN SPOR
+ TS MAX 9)
+DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
+LOCATION:beIN SPORTS MAX 9
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -624,7 +167,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b8f4ec5f3997ea17aeb7885af35aa7bd6d3c4de@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T150500Z
 DTEND:20261213T171000Z
 SUMMARY:Rugby · Rugby : Champions Cup | Bordeaux-Bègles / Stormers (Franc
@@ -642,13 +185,32 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:676d071c89308fecc748367f78e10789a0b997c8@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T150500Z
+DTEND:20261213T171500Z
+SUMMARY:Rugby · Rugby : Challenge Cup | Perpignan / Parme (beIN SPORTS MAX
+  8)
+DESCRIPTION:Retransmission d'un match de Challenge Cup de rugby à XV.
+LOCATION:beIN SPORTS MAX 8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:fb79003ae53683f9777ba4d9bd9bc4c025508b93@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T151500Z
 DTEND:20261213T171500Z
 SUMMARY:Rugby · Rugby : Champions Cup | Bordeaux-Bègles / Stormers (beIN 
  SPORTS 1)
-DESCRIPTION:Retransmission d'un match de Champions Cup de rugby à XV.
+DESCRIPTION:L'Union Bordeaux-Bègles\, double championne d'Europe en titre\
+ , reçoit les DHL Stormers\, au stade Chaban-Delmas\, pour la 2e journée 
+ de Champions Cup. Le club girondin sera porté par le retour de ses intern
+ ationaux français\, à l'exception de Louis Bielle-Biarrey\, blessé\, av
+ ec l'obli
 LOCATION:beIN SPORTS 1
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -658,7 +220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0241739a94ef6e96cb7e38927f0b56b20f18f3b0@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T160000Z
 DTEND:20261213T183000Z
 SUMMARY:Football · Rennes / Monaco (DAZN 2)
@@ -676,7 +238,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3d81646be27de0e16160d8df704ff1dbd4564017@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T160000Z
 DTEND:20261213T174500Z
 SUMMARY:Handball · Handball : Daikin StarLigue | Nantes / Paris-SG (beIN S
@@ -691,12 +253,17 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:70ed614109b93e7d78e032f61cb3c8909d77dd0d@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:b9949e93537f967817c610cae3e9c97b728ed1b7@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T163000Z
 DTEND:20261213T182500Z
-SUMMARY:Football · Coventry / Aston Villa (Canal+)
-DESCRIPTION:Premier League. 15e journée. Coventry / Aston Villa.
+SUMMARY:Football · Football : Premier League | Coventry / Aston Villa (Can
+ al+)
+DESCRIPTION:Ce duel des Midlands oppose deux formations de milieu de tablea
+ u aux dynamiques très proches. Coventry City\, le club promu\, affiche un
+  bilan singulier sans aucun match nul depuis le début de la saison (5 vic
+ toires\, 9 défaites). Ils restent sur un revers concédé sur la pelouse 
+ de 
 LOCATION:Canal+
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -705,18 +272,14 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bc8cc34ec2dad3318b680abc0a0c298fcc387e38@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:9aa1491882315bd0b60a2347903002cadf69d220@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T163000Z
-DTEND:20261213T182600Z
-SUMMARY:Football · Football : Premier League | Coventry / Aston Villa (Can
- al+ Foot)
-DESCRIPTION:Ce duel des Midlands oppose deux formations de milieu de tablea
- u aux dynamiques très proches. Coventry City\, le club promu\, affiche un
-  bilan singulier sans aucun match nul depuis le début de la saison (4 vic
- toires\, 8 défaites). Lors de la 11e journée\, les Sky Blues ont signé 
- un s
-LOCATION:Canal+ Foot
+DTEND:20261213T181000Z
+SUMMARY:Football · Coventry / Aston Villa (Canal+ Live 1)
+DESCRIPTION:Football. Premier League. 15e journée. — Premier League. 15e
+  journée. Coventry / Aston Villa.
+LOCATION:Canal+ Live 1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -724,17 +287,14 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b4e650bce82c2dcba700b98ffd1f5790ad6d0b78@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T163000Z
-DTEND:20261213T182600Z
-SUMMARY:Football · Tottenham Hotspur / Arsenal (Canal+ Premier League)
-DESCRIPTION:Football. Premier League. 14e journée. — Le très attendu No
- rth London Derby entre Tottenham et Arsenal\, pour le compte de la 14e jou
- rnée de Premier League\, oppose les deux grands rivaux du nord de Londres
- \, dans l'enceinte ultra-moderne des Spurs. Un derby a priori déséquilib
- ré entre des Gunners\, leaders du championnat e
-LOCATION:Canal+ Premier League
+UID:c71f73cb56996c348989a96def6c1d978def2204@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T164500Z
+DTEND:20261213T185500Z
+SUMMARY:Handball · Handball : Euro féminin | Allemagne / France (France 4
+ )
+DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
+LOCATION:France 4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -742,13 +302,13 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:221396d5dcdbfaea427e3813fc38dc5425a09ddf@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T171500Z
-DTEND:20261213T193000Z
-SUMMARY:Rugby · Rugby : Champions Cup | Racing 92 / Gloucester (beIN SPORT
- S 2)
-DESCRIPTION:Retransmission d'un match de Champions Cup de rugby à XV.
+UID:64e52bedec02a30c129f0f78eba6ff61e18966d9@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T170000Z
+DTEND:20261213T184500Z
+SUMMARY:Handball · Handball : Euro féminin | Allemagne / France (beIN SPO
+ RTS 2)
+DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
 LOCATION:beIN SPORTS 2
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -757,9 +317,26 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:083e12b8fe9963ff2004263a2efa1936c7aae663@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T180000Z
+UID:74d6b9569383339b5d1ca32957e3fa4e286fe37d@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T171500Z
+DTEND:20261213T184500Z
+SUMMARY:Rugby · Rugby : Champions Cup | Racing 92 / Gloucester (beIN SPORT
+ S MAX 8)
+DESCRIPTION:Le Racing 92 reçoit Gloucester\, à la Plenitude Arena de Nant
+ erre\, pour une affiche européenne inédite comptant pour la 2e journée 
+ de la Champions Cup.
+LOCATION:beIN SPORTS MAX 8
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:296c68fd83b3e44306eb4b0fad32a24efffe2efd@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T175700Z
 DTEND:20261213T201000Z
 SUMMARY:Basket-ball · Basket-ball : Betclic Elite | ASVEL Lyon-Villeurbann
  e / Paris Basketball (La chaine l’Équipe)
@@ -777,7 +354,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3db6079b98bf27cd30ab7a5eeef87384dd23be2c@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T185500Z
 DTEND:20261213T205900Z
 SUMMARY:Football · Football : Premier League | Crystal Palace / Manchester
@@ -795,8 +372,41 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:8d50bd326b5da6fb53015c6b627df5afd863d934@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T185500Z
+DTEND:20261213T205500Z
+SUMMARY:Football · Crystal Palace / Manchester United (Canal+ Live 1)
+DESCRIPTION:Football. Premier League. 15e journée. — Premier League. 15e
+  journée. Crystal Palace / Manchester United.
+LOCATION:Canal+ Live 1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:983de340411e6e24f55aab2b22a58f89f18551dc@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T193000Z
+DTEND:20261213T211500Z
+SUMMARY:Handball · Handball : Euro féminin | Pays-Bas / Suède (beIN SPOR
+ TS 3)
+DESCRIPTION:Les Pays-Bas affrontent la Suède\, à la Spodek Arena de Katow
+ ice\, en Pologne\, pour le compte de la 2e journée du tour principal de l
+ 'Euro féminin de handball. Ce duel oppose deux prétendantes au dernier c
+ arré\, qui jouent déjà leur survie dans la course aux demi-finales.
+LOCATION:beIN SPORTS 3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:d7526b8d8fdc6be22cfe5c4c9375bfffa4f3695f@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261213T203000Z
 DTEND:20261213T223000Z
 SUMMARY:Basket-ball · Basket-ball : NCAA | Houston / LSU (beIN SPORTS MAX 
@@ -811,14 +421,13 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5d7beb14cb2c2148c8c59c0f2da9f00a370470ad@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261213T215700Z
-DTEND:20261213T220000Z
-SUMMARY:Football · Nottingham / Brighton & Hove Albion (Canal+ Premier Lea
- gue)
+UID:0dfa771032a2ddd07b6768d4849572ad743d1fda@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261213T234300Z
+DTEND:20261214T012500Z
+SUMMARY:Football · Football : Premier League (Canal+ Premier League)
 DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
-  journée. Nottingham / Brighton &amp\; Hove Albion.
+  journée.
 LOCATION:Canal+ Premier League
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -828,7 +437,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aa6042dcba09a90643bd9bf91c2b75ca1901939a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261214T000000Z
 DTEND:20261214T013100Z
 SUMMARY:MMA · MMA : ARES Fighting Championship (Canal+ Sport 360)
@@ -845,7 +454,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7fbb98f63b1663bd79937180edc4523c494d72f2@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261214T000000Z
 DTEND:20261214T024500Z
 SUMMARY:Basket-ball · Basket-ball : NBA | San Antonio Spurs / Los Angeles 
@@ -860,8 +469,24 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:d8853b91735d7f348637d0007b7209d2e9f7c509@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261214T070000Z
+DTEND:20261214T083000Z
+SUMMARY:Handball · Handball : Daikin StarLigue | Saran / Chartres (beIN SP
+ ORTS 3)
+DESCRIPTION:Retransmission d'un match de la Daikin StarLigue\, la plus haut
+ e division du handball professionnel masculin en France.
+LOCATION:beIN SPORTS 3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:22c212e21607c85b88a2710c91d42e7a04b463b8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261214T101600Z
 DTEND:20261214T122100Z
 SUMMARY:Rugby · Rugby : Top 14 | Toulon / Bordeaux-Bègles (Canal+ Sport)
@@ -878,8 +503,23 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:10cd0f9aab76d497638750a2a5f8a695f599de28@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261214T140000Z
+DTEND:20261214T154500Z
+SUMMARY:Handball · Handball : Euro féminin | Tour principal (beIN SPORTS 
+ 3)
+DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
+LOCATION:beIN SPORTS 3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b8dcaf3b5589be743a8eed9ac5c266fb33e27a30@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261214T190000Z
 DTEND:20261214T220000Z
 SUMMARY:Hockey sur glace · Hockey sur glace : NHL | Ottawa Senators / Buff
@@ -895,7 +535,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:faf1a05a67bf011b50be9e9369458bc97af4c65a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261214T193000Z
 DTEND:20261214T214500Z
 SUMMARY:Football · Football : Ligue 2 BKT | Sochaux / Montpellier (beIN SP
@@ -913,7 +553,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebb5b3a588cb971266ebeaca83a9867239a30df4@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261214T195500Z
 DTEND:20261214T220000Z
 SUMMARY:Football · Football : Premier League | Hull City / Tottenham Hotsp
@@ -931,13 +571,13 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:2aabbc48cea6f869a86ed53866349f8e2377cfa8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:f3b3535c7c5abe8bdaa2473cef4a9932f4aa4e21@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261214T195500Z
-DTEND:20261214T215500Z
-SUMMARY:Football · Hull City / Tottenham (Canal+ Live 1)
+DTEND:20261214T214100Z
+SUMMARY:Football · Hull City / Tottenham Hotspur (Canal+ Live 1)
 DESCRIPTION:Football. Premier League. 15e journée. — Premier League. 15e
-  journée. Hull City / Tottenham.
+  journée. Hull City / Tottenham Hotspur.
 LOCATION:Canal+ Live 1
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -947,7 +587,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:70feca2c03f607a2f3a748d3540192c4bd2655e8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261214T230000Z
 DTEND:20261215T020000Z
 SUMMARY:MMA · MMA : PFL (RMC Sport 1)
@@ -965,7 +605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eb6b9a03828901e46ae26b93b37ab24db2694da1@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T000000Z
 DTEND:20261215T030000Z
 SUMMARY:Basket-ball · Orlando Magic / Philadelphia 76ers (DAZN 2)
@@ -983,7 +623,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d462dcf5fa2e33550ca0fb1d217073fbcad231eb@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T000000Z
 DTEND:20261215T024500Z
 SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 1)
@@ -998,7 +638,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7307ec3e0bbf523959be387f9fca39fb52ba5a45@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T003000Z
 DTEND:20261215T033000Z
 SUMMARY:Hockey sur glace · Hockey sur glace : NHL (beIN SPORTS MAX 4)
@@ -1013,7 +653,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:358933904b5e45d959bc73ea90ef39be93962609@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T050000Z
 DTEND:20261215T070000Z
 SUMMARY:Football · Rodez / Reims (beIN SPORTS 1)
@@ -1028,7 +668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6515535623346cdf63be8a803bd33f4f79ce981e@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T060200Z
 DTEND:20261215T062800Z
 SUMMARY:Football · Champions League Weekly (Canal+ Foot)
@@ -1041,23 +681,8 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:b65de06be0fd57ebd387c365b1dcb15caa324a45@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261215T062800Z
-DTEND:20261215T081300Z
-SUMMARY:Football · Hull City / Tottenham Hotspur (Canal+ Foot)
-DESCRIPTION:Football. Premier League. 15e journée. — Premier League. 15e
-  journée. Hull City / Tottenham Hotspur.
-LOCATION:Canal+ Foot
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a5950f639093c75484540efc6deaa72ab355eaf2@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T070000Z
 DTEND:20261215T083000Z
 SUMMARY:Handball · Handball : Ligue des champions féminine EHF (beIN SPOR
@@ -1073,7 +698,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fca7590cfc615e30770f46d6a452a63187604fd8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T083000Z
 DTEND:20261215T101500Z
 SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS 3)
@@ -1089,7 +714,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b16e8843f824a35ba593d0b896f8ccb158a37900@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T090000Z
 DTEND:20261215T110000Z
 SUMMARY:Football · Dunkerque / Red Star (beIN SPORTS 2)
@@ -1104,7 +729,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e86c0b6d4f894cabf885599ea758e3477f3d56f3@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T093000Z
 DTEND:20261215T094500Z
 SUMMARY:Basket-ball · Ça se passe sur beIN SPORTS (beIN SPORTS 1)
@@ -1118,7 +743,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecd274305c1b80009e6ca422dfa80a79cb8c6867@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T123000Z
 DTEND:20261215T143000Z
 SUMMARY:Football · Saint-Etienne / Nancy (beIN SPORTS 1)
@@ -1133,7 +758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0a030af34a688de33a95142e0430bd7515552ba3@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T123500Z
 DTEND:20261215T160000Z
 SUMMARY:Fléchettes · Fléchettes : Championnat du monde PDC (La chaine l
@@ -1149,8 +774,22 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:faf712432d1ac4594a76e954e1bfeec0bab53248@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261215T143000Z
+DTEND:20261215T153000Z
+SUMMARY:MMA · Le Vestiaire : Spécial PFL Lyon (RMC Sport 1)
+DESCRIPTION:
+LOCATION:RMC Sport 1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:172fb264210ab538743ed02983f298e417fb5071@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T151500Z
 DTEND:20261215T170000Z
 SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 1)
@@ -1163,22 +802,8 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:39bbebfa407aa7e21e723ab42d55ceacf385e97d@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261215T161300Z
-DTEND:20261215T175700Z
-SUMMARY:Football · Brighton & Hove Albion / Everton (Canal+ Foot)
-DESCRIPTION:Football. Premier League. 15e journée.
-LOCATION:Canal+ Foot
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a7ac6b69e387e0e11c09281fa512a0701109dc30@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T170000Z
 DTEND:20261215T190000Z
 SUMMARY:Basket-ball · Maccabi Rapyd Tel Aviv / Zalgiris Kaunas (EuroLeague
@@ -1193,7 +818,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e9da24b2056187e144aa7504038aee3011620eaa@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T170000Z
 DTEND:20261215T190000Z
 SUMMARY:Basket-ball · Balkan Botevgrad / Roma Basketball (EuroLeague TV)
@@ -1207,7 +832,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2223e2a82d1eb787ca2e3d8a5b97c8a0c93b9585@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T170000Z
 DTEND:20261215T190000Z
 SUMMARY:Handball · Handball : Euro féminin (France 4)
@@ -1225,7 +850,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8ac3e60232bbc995e23d9fe7952218f98dd49397@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T170000Z
 DTEND:20261215T184500Z
 SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 1)
@@ -1240,7 +865,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a1d43d3f0894a3b7edae804f95fa9285eb2292e5@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T171500Z
 DTEND:20261215T191500Z
 SUMMARY:Basket-ball · Anadolu Efes Istanbul / Partizan Mozzart Bet Belgrad
@@ -1255,7 +880,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:051b2c9cc7bc2351dd7d89b112cd2e5297396b47@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T174500Z
 DTEND:20261215T200000Z
 SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS 3)
@@ -1270,7 +895,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:899829c25904a026585cc04719e029a5df0f75b6@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T183000Z
 DTEND:20261215T203000Z
 SUMMARY:Basket-ball · Skyliners Frankfurt / London Lions (EuroLeague TV)
@@ -1284,7 +909,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:17d3b1980e65a4823f088bae6860c239c7f4a9dc@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T183000Z
 DTEND:20261215T203000Z
 SUMMARY:Basket-ball · Baglietto Derthona Tortona / Aris Thessaloniki (Euro
@@ -1299,7 +924,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e6464226abb2076ce7c771dc4a37eade1ad2cc69@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
 SUMMARY:Basket-ball · Napoli Basketball / Slask Wroclaw (EuroLeague TV)
@@ -1313,7 +938,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8cea7b3f6f6382fdb6cc7e2cd601771662234def@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T190000Z
 DTEND:20261215T210000Z
 SUMMARY:Basket-ball · Rostock Seawolves / Le Mans Sarthe Basket (EuroLeagu
@@ -1328,7 +953,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:53e6ac838e3c2aef82e0236b4a706a539a1550a4@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T191500Z
 DTEND:20261215T211500Z
 SUMMARY:Basket-ball · Fenerbahce Tarfin Istanbul / Hapoel IBI Tel Aviv (Eu
@@ -1343,7 +968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:05fd6f7303e55b858d88d3bf0f77063e4ea78f56@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
 SUMMARY:Basket-ball · Virtus Bologna / LDLC ASVEL Villeurbanne (EuroLeague
@@ -1358,7 +983,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:75651866d7e228904e6a8b839e73e171d4508ce2@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
 SUMMARY:Basket-ball · Valencia Basket / Dubai Basketball (EuroLeague TV)
@@ -1372,7 +997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:23526a1f66205bb18dd35a4ab61f1c6df2c9f9a7@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T193000Z
 DTEND:20261215T213000Z
 SUMMARY:Basket-ball · Kids&Us Manresa / Bahcesehir College Istanbul (EuroL
@@ -1387,7 +1012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4b2915baf8997f7db5a90fbc2c1c8bdcf939a80e@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T193000Z
 DTEND:20261215T211500Z
 SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 1)
@@ -1401,7 +1026,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b32d24dfcc695d74e64dfe83fd344f5e589c982@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T194500Z
 DTEND:20261215T214500Z
 SUMMARY:Basket-ball · Real Madrid / FC Bayern Munich (EuroLeague TV)
@@ -1415,7 +1040,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e3c48f1895e8980a6db47eec92bf0e7cdb74c271@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T194500Z
 DTEND:20261215T214500Z
 SUMMARY:Basket-ball · Paris Basketball / Olympiacos Piraeus (EuroLeague TV
@@ -1430,7 +1055,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bda625eb63aac6954a284ba43b3956cfce30d9a6@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T200000Z
 DTEND:20261215T220000Z
 SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 3)
@@ -1445,7 +1070,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:36f352be9639d0d3219ad8de9e7d7b611904a353@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261215T200300Z
 DTEND:20261215T213600Z
 SUMMARY:MMA · MMA : ARES Fighting Championship (Canal+ Sport 360)
@@ -1458,60 +1083,14 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:dd3cb81295cedf8a12aaa92d0b74f0c6646cf3ba@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261215T230100Z
-DTEND:20261216T004500Z
-SUMMARY:Football · Football : Premier League - Ipswich Town / Newcastle (C
- anal+ Foot)
-DESCRIPTION:Ipswich Town reçoit Newcastle United\, à Portman Road\, pour 
- le compte de la 15e journée de Premier League. Les Tractor Boys doivent l
- 'emporter à domicile\, afin de s'éloigner de la zone rouge. En déplacem
- ent\, les Magpies tenteront de ramener des points précieux pour recoller 
- à la p
-LOCATION:Canal+ Foot
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:0ae6a625e02805e5c58543f509cc2fe2d0981dd4@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261215T234500Z
-DTEND:20261216T011500Z
-SUMMARY:Handball · Handball : Daikin StarLigue (beIN SPORTS 3)
-DESCRIPTION:Nîmes / Toulouse. Daikin StarLigue. 14e journée.
-LOCATION:beIN SPORTS 3
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2f2a8f34e11b44f361616e678459267d404cc003@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:a90cd1d7f4f065578091ab685a242583d7dd0b2a@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T000000Z
 DTEND:20261216T030000Z
-SUMMARY:MMA · MMA : PFL Africa (RMC Sport 1)
-DESCRIPTION:PFL Africa. Finales.
-LOCATION:RMC Sport 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:b366260394aca56e06309bf1d6c6f457713c49ac@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T000000Z
-DTEND:20261216T030000Z
-SUMMARY:Hockey sur glace · Hockey sur glace : NHL (beIN SPORTS MAX 4)
-DESCRIPTION:Boston Bruins / Florida Panthers. NHL. Saison régulière. — 
- NHL. Saison régulière. Boston Bruins / Florida Panthers.
+SUMMARY:Hockey sur glace · Hockey sur glace : NHL | Boston Bruins / Florid
+ a Panthers (beIN SPORTS MAX 4)
+DESCRIPTION:Retransmission d'un match de NHL\, la prestigieuse ligue nord-a
+ méricaine de hockey sur glace.
 LOCATION:beIN SPORTS MAX 4
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1521,7 +1100,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91657ec547dd86c3386d0ae181cc9df7c382c4f0@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T010000Z
 DTEND:20261216T040000Z
 SUMMARY:Basket-ball · Cleveland Cavaliers / San Antonio Spurs (DAZN 1)
@@ -1538,13 +1117,14 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9759eac6fcab62c394047cd371d4c54115c7703b@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:11b79a730ad25d5a033db53150720aa105f181dd@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T010000Z
 DTEND:20261216T034500Z
-SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 1)
-DESCRIPTION:Cleveland Cavaliers / San Antonio Spurs. NBA. Saison régulièr
- e.
+SUMMARY:Basket-ball · Basket-ball : NBA | Cleveland Cavaliers / San Antoni
+ o Spurs (beIN SPORTS 1)
+DESCRIPTION:Diffusion d'un match de la NBA (National Basketball Association
+ )\, la prestigieuse ligue américaine de basketball.
 LOCATION:beIN SPORTS 1
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1553,26 +1133,8 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:6742a3a09c174c0cb37bc9a7a2399cc6254a985d@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T030000Z
-DTEND:20261216T050000Z
-SUMMARY:Football · Football : Ligue 2 BKT (beIN SPORTS 2)
-DESCRIPTION:Retransmission d'une rencontre disputée dans le cadre de la Li
- gue 2\, la deuxième division du championnat de football professionnel en 
- France\, créée en 1933 et placée sous l'égide de la Ligue de football 
- professionnel (LFP). Clubs relégués\, promus\, adeptes de l'ascenseur et
-  pensio
-LOCATION:beIN SPORTS 2
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:40ec7cb84d8c5d6305e47996a7404e366de0979d@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T040000Z
 DTEND:20261216T070000Z
 SUMMARY:Basket-ball · Portland Trail Blazers / Denver Nuggets (DAZN 2)
@@ -1589,13 +1151,14 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:5cc7e4157007aefc302a6f305bbd1f3b78e914a2@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:b48b629eebef7c339edc818f496dd2cdcfdb4627@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T040000Z
 DTEND:20261216T064500Z
-SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 1)
-DESCRIPTION:Portland Trail Blazers / Denver Nuggets. NBA. Saison régulièr
- e.
+SUMMARY:Basket-ball · Basket-ball : NBA | Portland Trail Blazers / Denver 
+ Nuggets (beIN SPORTS 1)
+DESCRIPTION:Diffusion d'un match de la NBA (National Basketball Association
+ )\, la prestigieuse ligue américaine de basketball.
 LOCATION:beIN SPORTS 1
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1604,17 +1167,13 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7b3fc3c6835a9ca4a7e52e58ea6828fe63bb1a5f@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T063000Z
-DTEND:20261216T071900Z
-SUMMARY:MotoGP · Moto GP : Grand Prix de Valence (Canal+ Sport 360)
-DESCRIPTION:Grand Prix de Valence. La course des Moto GP. Championnat du mo
- nde de vitesse. — A l'aube du Grand Prix du Portugal\, l'Espagnol Marc M
- árquez était leader indiscutable du classement général. Sauf si un cas
-  inattendu se produit\, il devrait fêter son titre de champion du monde 
- à Valence.
-LOCATION:Canal+ Sport 360
+UID:36e7e28539909ebab5cdb1cc6f28ebe7c015fd1e@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261216T142000Z
+DTEND:20261216T155500Z
+SUMMARY:Handball · Handball : Euro féminin | Croatie / France (France 4)
+DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
+LOCATION:France 4
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT15M
@@ -1622,108 +1181,13 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:098be7357da24eb28c07eaa013ccd7a05d733ee1@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T070000Z
-DTEND:20261216T083000Z
-SUMMARY:Handball · Handball : Daikin StarLigue (beIN SPORTS 3)
-DESCRIPTION:Nantes / Paris-SG. Daikin StarLigue. 14e journée.
-LOCATION:beIN SPORTS 3
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:31baf933d2eacf9cd22fbbd3ecc3fe6335a6ff46@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T083000Z
-DTEND:20261216T101300Z
-SUMMARY:Football · Football : Premier League - Manchester City / Chelsea (
- Canal+ Foot)
-DESCRIPTION:A l'Etihad Stadium\, Manchester City n'a pas le droit à l'erre
- ur pour maintenir la pression sur Arsenal en tête du championnat et conse
- rver sa place sur le podium face à la concurrence de Brighton et Liverpoo
- l. Les Citizens accueillent des Blues de Chelsea qui restent sur deux vic
-LOCATION:Canal+ Foot
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:77c5e8520b3930654592ae3373d65cbcd6ab91c8@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T083000Z
-DTEND:20261216T103000Z
-SUMMARY:Rugby · Lions / Toulouse (beIN SPORTS 3)
-DESCRIPTION:Rugby. Champions Cup. 2e journée. Groupe 2.
-LOCATION:beIN SPORTS 3
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c299741b1e1304287e66fd3a6cec752ea433c45d@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T103000Z
-DTEND:20261216T123000Z
-SUMMARY:Rugby · Toulon / Black Lion (beIN SPORTS 3)
-DESCRIPTION:Rugby. Challenge Cup. 2e journée. Poule 3.
-LOCATION:beIN SPORTS 3
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:027509137c12bf5203d6a5493712a25352ed7417@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T104000Z
-DTEND:20261216T122200Z
-SUMMARY:Football · Football : Premier League - Liverpool / Leeds (Canal+ F
- oot)
-DESCRIPTION:Match de haut de tableau en Premier League entre deux équipes 
- qui réalisent un début de saison solide. Avantage aux Reds qui évoluero
- nt devant leur public d'Anfield.
-LOCATION:Canal+ Foot
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f88824a41fa24b87447344710091f7e5278b55a4@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T130000Z
-DTEND:20261216T160000Z
-SUMMARY:MMA · Jiu-jitsu brésilien : UFC BJJ (RMC Sport 1)
-DESCRIPTION:Brianna Ste-Marie - Aurelie Le Vern. UFC BJJ. UFC BJJ 14. Poids
-  plumes.
-LOCATION:RMC Sport 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:c64af1d8fd31b77b7131f57bbdb6a39c1b15db49@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:d937828da1b433f68f6e3d2dfa14a59fb50433c2@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T143000Z
 DTEND:20261216T161500Z
-SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 2)
-DESCRIPTION:Retransmission d'un match de l'Euro féminin de handball. Cette
-  compétition placée sous l'égide de l'EHF se déroule généralement to
- us les deux ans\, et réunit les meilleures nations européennes qui y acc
- èdent après des cycles de qualifications. La première édition a eu lie
- u en 1994
+SUMMARY:Handball · Handball : Euro féminin | Croatie / France (beIN SPORT
+ S 2)
+DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
 LOCATION:beIN SPORTS 2
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1732,27 +1196,8 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:e4572a2d3ca9097b3fe2e6e62a98c7d40a9e7ea3@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T154000Z
-DTEND:20261216T172400Z
-SUMMARY:Football · Football : Premier League - Arsenal / Bournemouth (Cana
- l+ Foot)
-DESCRIPTION:Arsenal et Bournemouth réalisent un excellent début d'exercic
- e 2026/2027\, occupant tous deux le haut du tableau de la Premier League. 
- Les Gunners dominent le championnat avec une belle avance sur leurs princi
- paux poursuivants. De leur côté\, les Cherries d'Andoni Iraola sont inst
- a
-LOCATION:Canal+ Foot
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:3558067008aee5670f8d752c43abe0123161e3d8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T163000Z
 DTEND:20261216T183000Z
 SUMMARY:Basket-ball · Turk Telekom Ankara / Umana Reyer Venice (EuroLeague
@@ -1767,7 +1212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:62219883394e6ae8c80eb0d04b86cfcd478b954d@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T170000Z
 DTEND:20261216T190000Z
 SUMMARY:Basket-ball · Besiktas Fuzul Istanbul / Armani Olimpia Milan (Euro
@@ -1782,7 +1227,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8800d259c0046d448307bdfc04b42b3e4e8734c8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T170000Z
 DTEND:20261216T190000Z
 SUMMARY:Basket-ball · U-BT Cluj-Napoca / Siauliai Basketball (EuroLeague T
@@ -1796,8 +1241,23 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:d3f9d08243844b7d66ebec061dbdea279e28f875@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261216T170000Z
+DTEND:20261216T184500Z
+SUMMARY:Handball · Handball : Euro féminin | Pays-Bas / Allemagne (beIN S
+ PORTS 2)
+DESCRIPTION:Retransmission de matchs de l'Euro féminin de handball.
+LOCATION:beIN SPORTS 2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:f3ee6f72417d12c48f92787493721fa09b0eeace@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T173000Z
 DTEND:20261216T193000Z
 SUMMARY:Basket-ball · Cedevita Olimpija Ljubljana / Riga Zelli (EuroLeague
@@ -1812,7 +1272,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7a63696a74316bbac38410457b0873b7d46063a3@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Basket-ball · PAOK Thessaloniki / Lietkabelis Panevezys (EuroLeagu
@@ -1827,7 +1287,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:717ebd8076e97d3124e294ae6be46e1931cca12e@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Basket-ball · NINERS Chemnitz / Dolomiti Energia Trento (EuroLeagu
@@ -1842,7 +1302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2916de868c68c856b168fab0d76e093a67501dab@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T180000Z
 DTEND:20261216T200000Z
 SUMMARY:Basket-ball · Buducnost VOLI Podgorica / Tofas Bursa (EuroLeague T
@@ -1857,7 +1317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:24a83ee3ca7558a5ae8c215b3cb459c39ac53a61@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T183000Z
 DTEND:20261216T203000Z
 SUMMARY:Basket-ball · BOSNA BH Telecom Sarajevo / ratiopharm ulm (EuroLeag
@@ -1872,7 +1332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b3dabee40d0867f987348f8478926e27b7af9074@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T183000Z
 DTEND:20261216T203000Z
 SUMMARY:Basket-ball · Cosea JL Bourg-en-Bresse / Neptunas Klaipeda (EuroLe
@@ -1887,7 +1347,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aedc9043b935ea34881046d90b80a618b79c1e3c@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T190000Z
 DTEND:20261216T210000Z
 SUMMARY:Basket-ball · Hapoel Midtown Jerusalem / Recoletas Salud San Pablo
@@ -1902,7 +1362,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9d687b681f2d6aaf3c710927cabc7d5a2c476f06@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T191500Z
 DTEND:20261216T211500Z
 SUMMARY:Basket-ball · Panathinaikos AKTOR Athens / Crvena Zvezda Meridianb
@@ -1916,14 +1376,14 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:52201ac3aa49792408673df2462bb56ec6de36e8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:4e02bce7782a815c2f9a2447f0e082421ec2444a@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T191500Z
 DTEND:20261216T211500Z
-SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS 3)
-DESCRIPTION:Panathinaïkos / Etoile Rouge Belgrade. Euroligue masculine. 17
- e journée. — Euroligue masculine. 17e journée. Panathinaïkos / Etoile
-  Rouge Belgrade.
+SUMMARY:Basket-ball · Basket-ball : Euroligue masculine | Panathinaïkos /
+  Etoile Rouge Belgrade (beIN SPORTS 3)
+DESCRIPTION:A suivre des matchs de la prestigieuse EuroLigue de basket-ball
+ \, officiellement appelée EuroLeague.
 LOCATION:beIN SPORTS 3
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1933,7 +1393,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:de568640efeda42f62100690c73d54942e12eda4@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
 SUMMARY:Basket-ball · Kosner Baskonia Vitoria-Gasteiz / FC Barcelona (Euro
@@ -1948,7 +1408,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:766357324cc515531d72934c517346b6b16441aa@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T193000Z
 DTEND:20261216T213000Z
 SUMMARY:Basket-ball · Maxima Roma / La Laguna Tenerife (EuroLeague TV)
@@ -1961,14 +1421,17 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:20171a171a3d7ffde06de7003e59036d6315f625@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T195800Z
-DTEND:20261216T220000Z
-SUMMARY:Football · La grande soirée Ligue des Champions (La chaine l’É
- quipe)
-DESCRIPTION:Analyses\, chiffres-clés\, pronostics\, débats et commentaire
- s détaillés rythment cette grande soirée.
+UID:0ef86caa879304886fd00aef317848d0908378bf@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261216T195000Z
+DTEND:20261216T221000Z
+SUMMARY:Football · Football : Ligue des champions féminine | Lyon / Hacke
+ n (La chaine l’Équipe)
+DESCRIPTION:Les Lyonnes de l'OL en terminent avec la phase de la Ligue des 
+ champions féminines\, et entendent bien s'affirmer parmi les favorites au
+  titre à l'occasion de la réception du club suédois de Hacken. Emmenée
+ s notamment par son attaquante norvégiennes Ada Hegerberg\, les Lyonnaise
+ s s
 LOCATION:La chaine l’Équipe
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -1977,56 +1440,14 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:470d5bbe8a10f9ba4a3e59b6b579f56363d40519@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T201000Z
-DTEND:20261216T221300Z
-SUMMARY:Football · Newcastle United / Manchester United (Canal+ Sport 360)
-DESCRIPTION:Football. Premier League. 13e journée. — Premier League. 13e
-  journée. Newcastle United / Manchester United.
-LOCATION:Canal+ Sport 360
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:cae15526083417edb4d80bb3a93cd3fd9685bd00@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T204500Z
-DTEND:20261216T211500Z
-SUMMARY:MMA · Format PFL (RMC Sport 1)
-DESCRIPTION:PFL Bruxelles. Poids coqs : Taylor Lapilus - Jake Hadley
-LOCATION:RMC Sport 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5ba5614073ed58b4a0d810b889ec63a035975836@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T211500Z
-DTEND:20261216T214500Z
-SUMMARY:MMA · Format PFL (RMC Sport 1)
-DESCRIPTION:PFL Dubai. Poids coqs : Taylor Lapilus - Kasum Kasumov
-LOCATION:RMC Sport 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f8b5ce736912994779f18a185d0e8f3aaa08946c@programme-tv-sport
-DTSTAMP:20261213T000638Z
+UID:314349a1b41badc1766db1774ffc77f09858e6f4@programme-tv-sport
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T211500Z
 DTEND:20261216T231500Z
-SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS 3)
-DESCRIPTION:Paris Basketball / Olympiakos. Euroligue masculine. 17e journé
- e. — Euroligue masculine. 17e journée. Paris Basketball / Olympiakos.
+SUMMARY:Basket-ball · Basket-ball : Euroligue masculine | Paris Basketball
+  / Olympiakos (beIN SPORTS 3)
+DESCRIPTION:A suivre des matchs de la prestigieuse EuroLigue de basket-ball
+ \, officiellement appelée EuroLeague.
 LOCATION:beIN SPORTS 3
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -2035,23 +1456,8 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:fba792f49a872fd82ad12f80446748b2833b8e1e@programme-tv-sport
-DTSTAMP:20261213T000638Z
-DTSTART:20261216T214500Z
-DTEND:20261217T004500Z
-SUMMARY:MMA · MMA : UFC (RMC Sport 1)
-DESCRIPTION:Charles Oliveira / Diego Lopes. MMA : Ultimate Fighting Champio
- nship.
-LOCATION:RMC Sport 1
-BEGIN:VALARM
-ACTION:DISPLAY
-TRIGGER:-PT15M
-DESCRIPTION:Bientôt à la TV
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:116b0c170011a1ab9c67f00ab4ebc8c07ccf1d83@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261216T231500Z
 DTEND:20261217T004500Z
 SUMMARY:Handball · Handball : Daikin StarLigue (beIN SPORTS 3)
@@ -2068,8 +1474,26 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:466154cbe037d72c5a573844d365c95ebe0b878b@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261217T000000Z
+DTEND:20261217T020000Z
+SUMMARY:Football · Football : Ligue 2 BKT (beIN SPORTS 2)
+DESCRIPTION:Retransmission d'une rencontre disputée dans le cadre de la Li
+ gue 2\, la deuxième division du championnat de football professionnel en 
+ France\, créée en 1933 et placée sous l'égide de la Ligue de football 
+ professionnel (LFP). Clubs relégués\, promus\, adeptes de l'ascenseur et
+  pensio
+LOCATION:beIN SPORTS 2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:6a3f4158398e1823f06f9ed0b23f7e7d4ccb4bc2@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T010000Z
 DTEND:20261217T040500Z
 SUMMARY:Basket-ball · Oklahoma City Thunder / Sacramento Kings (DAZN 2)
@@ -2087,7 +1511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0e62b1d0417d6d3d7a8605cb84ed49e03ebfdc2a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T010000Z
 DTEND:20261217T030000Z
 SUMMARY:Football · Football : Ligue 2 BKT (beIN SPORTS 1)
@@ -2104,8 +1528,22 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:889175239e6ccbd2b72541ceacd5b6abf0721a51@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261217T013000Z
+DTEND:20261217T043000Z
+SUMMARY:MMA · MMA : PFL Africa (RMC Sport 1)
+DESCRIPTION:PFL Africa. Finales.
+LOCATION:RMC Sport 1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:47775f9d9ce43070621b72c53c3b33cbe788c89a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T023000Z
 DTEND:20261217T053000Z
 SUMMARY:Basket-ball · Minnesota Timberwolves / Los Angeles Lakers (DAZN 1)
@@ -2123,7 +1561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4b80ea3cf16b1dd0dd8ba846a7c016aa70be805f@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T023000Z
 DTEND:20261217T051500Z
 SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 2)
@@ -2140,8 +1578,60 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:386657a34542c332a9496b1de63f3f12c16a0408@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261217T060000Z
+DTEND:20261217T090000Z
+SUMMARY:MMA · Jiu-jitsu brésilien : UFC BJJ (RMC Sport 1)
+DESCRIPTION:Brianna Ste-Marie - Aurelie Le Vern. UFC BJJ. UFC BJJ 14. Poids
+  plumes.
+LOCATION:RMC Sport 1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2955048107b1756b7b984a8c8ed0c0505208c85c@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261217T085800Z
+DTEND:20261217T104200Z
+SUMMARY:Football · Football : Premier League - Arsenal / Bournemouth (Cana
+ l+ Foot)
+DESCRIPTION:Arsenal et Bournemouth réalisent un excellent début d'exercic
+ e 2026/2027\, occupant tous deux le haut du tableau de la Premier League. 
+ Les Gunners dominent le championnat avec une belle avance sur leurs princi
+ paux poursuivants. De leur côté\, les Cherries d'Andoni Iraola sont inst
+ a
+LOCATION:Canal+ Foot
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0c875f0220ca562badeb8a5c8dbda9464771d27c@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261217T093000Z
+DTEND:20261217T110000Z
+SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 3)
+DESCRIPTION:Retransmission d'un match de l'Euro féminin de handball. Cette
+  compétition placée sous l'égide de l'EHF se déroule généralement to
+ us les deux ans\, et réunit les meilleures nations européennes qui y acc
+ èdent après des cycles de qualifications. La première édition a eu lie
+ u en 1994
+LOCATION:beIN SPORTS 3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:98dc70c650e7bfa30cb73599f3d0d51b7e2e6c76@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T105400Z
 DTEND:20261217T123800Z
 SUMMARY:Football · Football : Premier League - Brighton & Hove Albion / Ev
@@ -2160,7 +1650,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:07547c5a2dda499124e08a148caf538dee1fd8d0@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T110000Z
 DTEND:20261217T130000Z
 SUMMARY:Rugby · Rugby : Champions Cup (beIN SPORTS 3)
@@ -2178,7 +1668,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d092ddcd43f803444c496bc0fbf4cdac8f003ca@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T114500Z
 DTEND:20261217T121600Z
 SUMMARY:Formule 1 · On Board F1 (Canal+ Sport 360)
@@ -2192,7 +1682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d3b4c34df13b316cab556bd21372861b47629364@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T124900Z
 DTEND:20261217T131700Z
 SUMMARY:Formule 1 · Formule 1 : La fabrique des rêves (Canal+ Sport 360)
@@ -2210,7 +1700,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bfdda9698e3b4fec83775424b3ea8f7f299a66a2@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T130000Z
 DTEND:20261217T144500Z
 SUMMARY:Basket-ball · Basket-ball : NCAA (beIN SPORTS 1)
@@ -2227,8 +1717,26 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:f83688b37fd1ef55c06f1dab5219b54851a5306f@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261217T155500Z
+DTEND:20261217T173800Z
+SUMMARY:Football · Football : Premier League - Manchester City / Chelsea (
+ Canal+ Foot)
+DESCRIPTION:A l'Etihad Stadium\, Manchester City n'a pas le droit à l'erre
+ ur pour maintenir la pression sur Arsenal en tête du championnat et conse
+ rver sa place sur le podium face à la concurrence de Brighton et Liverpoo
+ l. Les Citizens accueillent des Blues de Chelsea qui restent sur deux vic
+LOCATION:Canal+ Foot
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3ec772a038bd1b73775494bad7ab8af33dbb3618@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T170000Z
 DTEND:20261217T184500Z
 SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 1)
@@ -2246,7 +1754,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:520f05b63b530e395e4567d0ba423152cdff79a0@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T180000Z
 DTEND:20261217T200000Z
 SUMMARY:Basket-ball · Hapoel IBI Tel Aviv / Zalgiris Kaunas (EuroLeague TV
@@ -2261,7 +1769,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a47f29ca0f074b8b081ab9bc28fc4fe7c03696f7@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
 SUMMARY:Basket-ball · Fenerbahce Tarfin Istanbul / Maccabi Rapyd Tel Aviv 
@@ -2276,7 +1784,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4127aec1ac642d333139fd1c32e448363c2d4317@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T190000Z
 DTEND:20261217T210000Z
 SUMMARY:Basket-ball · LDLC ASVEL Villeurbanne / Dubai Basketball (EuroLeag
@@ -2290,8 +1798,26 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:c8840f3e3ce6def5aac5d37db161ebef374e0fcd@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261217T193000Z
+DTEND:20261217T211500Z
+SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 1)
+DESCRIPTION:3e journée. Groupe E : Ukraine / France — La 3e journée du 
+ groupe E de cet Euro féminin oppose l'Ukraine à la France. Les Français
+ es de Sarah Bouktit partent largement favorites de ce duel\, face à une s
+ élection qui s'est difficilement qualifiée pour la compétition\, et don
+ t le meilleur classement remonte à 2003 avec une 4
+LOCATION:beIN SPORTS 1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:33f12414da4486b5a9da477bfede5f9e891ca075@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T193500Z
 DTEND:20261217T214500Z
 SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS MAX 4
@@ -2307,7 +1833,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:62dfa56c8c1c4a8b4858af4a884d1203622e868e@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T194500Z
 DTEND:20261217T214500Z
 SUMMARY:Basket-ball · Real Madrid / Valencia Basket (EuroLeague TV)
@@ -2320,8 +1846,23 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:e8031f95f399545cac0c2db669043617fe45c729@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261217T230000Z
+DTEND:20261218T020000Z
+SUMMARY:Fléchettes · Fléchettes : Championnat du monde PDC (La chaine l
+ ’Équipe)
+DESCRIPTION:Championnat du monde PDC. 1er tour.
+LOCATION:La chaine l’Équipe
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ab5b4e05c498a3485454bc3d0eaa68d2507e70ec@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261217T233000Z
 DTEND:20261218T013000Z
 SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS 3)
@@ -2337,7 +1878,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e7d2b7a2a2d07089286cb90503a9f93d1a5152f4@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T050000Z
 DTEND:20261218T070000Z
 SUMMARY:Football · Football (beIN SPORTS 2)
@@ -2355,7 +1896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7c11d88d5446bd065ccdadc3262c3c51f6197b38@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T061800Z
 DTEND:20261218T080400Z
 SUMMARY:Formule 1 · Formule 1 : Grand Prix d'Abu Dhabi (Canal+ Sport)
@@ -2373,7 +1914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ddd3bff14fe906cab1464c288ca27db73edce75@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T070000Z
 DTEND:20261218T090000Z
 SUMMARY:Rugby · Bordeaux-Bègles / Stormers (beIN SPORTS 3)
@@ -2387,7 +1928,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:569691e617eaa631948d49a31130f4acfa3c30b6@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T110000Z
 DTEND:20261218T130000Z
 SUMMARY:Football · Football (beIN SPORTS 2)
@@ -2405,7 +1946,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6c8035c2b3a8002b3302100e462818e69b7e92d0@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T130000Z
 DTEND:20261218T150000Z
 SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS 3)
@@ -2421,7 +1962,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b4d6f766b4da0af901ddcbad317ed01c241c776d@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T150000Z
 DTEND:20261218T170000Z
 SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 3)
@@ -2435,7 +1976,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b22a5db63b6ca6cbfac98157cc3fa299bcced0b@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T155500Z
 DTEND:20261218T180000Z
 SUMMARY:Football · Pyramids / Al-Hilal Omdurman (beIN SPORTS MAX 6)
@@ -2449,7 +1990,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cb0c167976926daa8d4da247152de423fa96c56b@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T173000Z
 DTEND:20261218T193000Z
 SUMMARY:Basket-ball · Anadolu Efes Istanbul / Armani Olimpia Milan (EuroLe
@@ -2464,7 +2005,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:878b6fcc7b487e0d23218939ec1c2757d3122af4@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T183000Z
 DTEND:20261218T203000Z
 SUMMARY:Basket-ball · Olympiacos Piraeus / Partizan Mozzart Bet Belgrade (
@@ -2479,7 +2020,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:289c20349f84d73345d1632b6ce6d6a847275fbd@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T190000Z
 DTEND:20261218T210000Z
 SUMMARY:Basket-ball · FC Bayern Munich / Panathinaikos AKTOR Athens (EuroL
@@ -2494,7 +2035,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:be41b2da7a9f0402061fed2203112cbe7541e2b7@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T190000Z
 DTEND:20261218T193000Z
 SUMMARY:MMA · Format UFC (RMC Sport 1)
@@ -2508,7 +2049,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6ce1ad4dc09fa27854e3192145f1c73315499028@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T192000Z
 DTEND:20261218T213000Z
 SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS MAX 1
@@ -2527,7 +2068,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:48284e063dafc70f8a0d8811db572b31eb4894bc@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:Basket-ball · Kosner Baskonia Vitoria-Gasteiz / Paris Basketball (
@@ -2542,7 +2083,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f9c20174a412c23852816043b6ca5023ced50c36@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T193000Z
 DTEND:20261218T213000Z
 SUMMARY:Basket-ball · Crvena Zvezda Meridianbet Belgrade / Besiktas Fuzul 
@@ -2557,7 +2098,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08494a96f24537ea3970a82efeee8b9f5df5786a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T193000Z
 DTEND:20261218T211500Z
 SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 3)
@@ -2571,7 +2112,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6f944fa26256d1a09ddc767172f99d487bc94650@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T194500Z
 DTEND:20261218T214500Z
 SUMMARY:Basket-ball · FC Barcelona / Virtus Bologna (EuroLeague TV)
@@ -2585,7 +2126,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0eb90324686c3b06c3c8412a1d5c0681038b220d@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261218T220000Z
 DTEND:20261219T000000Z
 SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS 3)
@@ -2600,8 +2141,22 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:3dedf2d1269a430ea52aee325e996ca493e42380@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261218T230000Z
+DTEND:20261219T000000Z
+SUMMARY:MMA · MMA : Countdown UFC (RMC Sport 1)
+DESCRIPTION:UFC 335
+LOCATION:RMC Sport 1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:6354a1666627e2b39cf45268143a935d6c6aecc1@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T000000Z
 DTEND:20261219T013000Z
 SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 3)
@@ -2619,7 +2174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38a05c9e493b3ae968ba555cd1c9d1e20caa3578@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T000000Z
 DTEND:20261219T030000Z
 SUMMARY:Hockey sur glace · Hockey sur glace : NHL (beIN SPORTS MAX 4)
@@ -2634,7 +2189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dbe82d16a6486ec89d588babae847591c1eb5e6b@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T062200Z
 DTEND:20261219T080500Z
 SUMMARY:Football · Football : Premier League - Hull City / Tottenham (Cana
@@ -2651,7 +2206,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4e29cc98fb2988f0a776fb34201c556dd0946753@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T070000Z
 DTEND:20261219T083000Z
 SUMMARY:Handball · Handball : Ligue des champions (beIN SPORTS 3)
@@ -2669,7 +2224,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ecda20bc9f1a4f6a4f451b8787fb9a5823a2349d@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T073000Z
 DTEND:20261219T080000Z
 SUMMARY:Football · Tir sportif : Ligue des champions européenne (Eurospor
@@ -2685,7 +2240,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2897c468030f1d6143841ad4bb74aa53686cae07@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T080000Z
 DTEND:20261219T084500Z
 SUMMARY:Football · Tir sportif : Ligue des champions européenne (Eurospor
@@ -2701,7 +2256,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1f16733aa9fe2ab99d0be2fb5965b75263342848@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T110300Z
 DTEND:20261219T110400Z
 SUMMARY:Football · Sommaire Premier League (Canal+ Premier League)
@@ -2715,7 +2270,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b64a47513b8219c5cfc150302f244898ca8c1db@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T122500Z
 DTEND:20261219T143600Z
 SUMMARY:Football · Football : Premier League - Brentford / Newcastle (Cana
@@ -2734,7 +2289,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e5e40969f6f2579da787435bb9e9fcd5b4b2203@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T122500Z
 DTEND:20261219T142500Z
 SUMMARY:Football · Brentford / Newcastle (Canal+ Live 5)
@@ -2752,7 +2307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:35ca633053ddacb762adf82ca1a471ddf0722d02@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T122500Z
 DTEND:20261219T143500Z
 SUMMARY:Football · Brentford / Newcastle United (Canal+ Premier League)
@@ -2767,7 +2322,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:eec80ace7da18c0ac9f38483cf787309dac40ff5@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T123000Z
 DTEND:20261219T135600Z
 SUMMARY:Formule 1 · Formule 1 : Grand Prix du Qatar (Canal+ Sport)
@@ -2782,7 +2337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:140ba2c4a07f252ac4d7265a3584f203489ae0ba@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T125300Z
 DTEND:20261219T150000Z
 SUMMARY:Football · Red Star / Grenoble (beIN SPORTS MAX 4)
@@ -2796,7 +2351,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b3a030b80c427b09d1efdf959318efbc22de0328@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T132000Z
 DTEND:20261219T152000Z
 SUMMARY:Rugby · Lyon / Toulon (Canal+ Live 1)
@@ -2811,7 +2366,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:79b3a56968c2b28085ca73a2dc5763111a2ad962@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T141500Z
 DTEND:20261219T154000Z
 SUMMARY:Formule 1 · Formule 1 : Grand Prix du Qatar (Canal+ Sport)
@@ -2826,7 +2381,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6efcb889ad107e00feb0d6d3d7161b04214b7cd9@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T145500Z
 DTEND:20261219T165500Z
 SUMMARY:Football · Manchester City / Hull City (Canal+ Live 6)
@@ -2844,7 +2399,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9d3e1ea16a5d92f8989dd73814b9f9a23418c1b9@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T145500Z
 DTEND:20261219T165500Z
 SUMMARY:Football · Leeds / Fulham (Canal+ Live 7)
@@ -2862,7 +2417,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c907d21bee09e29b652c1e849b7384d804182a69@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T145500Z
 DTEND:20261219T165500Z
 SUMMARY:Football · Bournemouth / Coventry City (Canal+ Live 8)
@@ -2880,7 +2435,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:471e734358ddea77ca37a24e76df64a591679f2a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T145900Z
 DTEND:20261219T170200Z
 SUMMARY:Football · Football : Premier League - Multiplex (Canal+ Foot)
@@ -2895,7 +2450,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a766f029b4e95b340c46ed700a710175bc4e8277@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T145900Z
 DTEND:20261219T170200Z
 SUMMARY:Football · Multiplex (Canal+ Premier League)
@@ -2909,8 +2464,26 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:42c2d74b143800200a4e40803917fa7a7b8a69b5@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261219T150000Z
+DTEND:20261219T170000Z
+SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 3)
+DESCRIPTION:Saison régulière : Miami Heat / Cleveland Cavaliers — Diffu
+ sion d'un match de NBA (National Basketball Association)\, la ligue améri
+ caine de basketball. Depuis 1946\, les parquets américains et canadiens v
+ oient s'affronter des franchises de légende comme les Lakers\, les Bulls\
+ , les Celtics ou bien encore les Spurs. Des joueurs NBA sont
+LOCATION:beIN SPORTS 3
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:6e23ffdf99fdf46b4460c832bcb539824b1446e9@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T152500Z
 DTEND:20261219T172500Z
 SUMMARY:Rugby · ASM Clermont / Montpellier (Canal+ Live 1)
@@ -2926,7 +2499,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:af2abda6ad9b9a56a203b99157f45f0702907cf0@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T153000Z
 DTEND:20261219T173000Z
 SUMMARY:Rugby · Bayonne / Perpignan (Canal+ Live 2)
@@ -2940,7 +2513,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:25c7c33cbab22f92f990997d5157ec8036c5e13b@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T153000Z
 DTEND:20261219T173000Z
 SUMMARY:Rugby · La Rochelle / Castres (Canal+ Live 3)
@@ -2954,7 +2527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7fa3372fe8f0d7b8fb70120026eba8d4aea90254@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T153000Z
 DTEND:20261219T173000Z
 SUMMARY:Rugby · Racing 92 / Vannes (Canal+ Live 4)
@@ -2970,7 +2543,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:22dbcae93221b5abff7f3cdc54fccb70bf53c0ad@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T172400Z
 DTEND:20261219T193100Z
 SUMMARY:Football · Football : Premier League - Liverpool / Tottenham (Cana
@@ -2987,7 +2560,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6a67ff3cbd91cf329196245ac23892a1cab42af7@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T172500Z
 DTEND:20261219T192500Z
 SUMMARY:Football · Liverpool / Tottenham (Canal+ Live 5)
@@ -3003,7 +2576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:53598d7da8ab272e6cc1955eee9c99a4a35dd252@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T172500Z
 DTEND:20261219T192900Z
 SUMMARY:Football · Liverpool / Tottenham Hotspur (Canal+ Premier League)
@@ -3018,7 +2591,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ebfeb17fe51cb96d7a092021d4505f98d5764a51@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T174000Z
 DTEND:20261219T192100Z
 SUMMARY:Formule 1 · Formule 1 : Grand Prix du Qatar (Canal+ Sport)
@@ -3033,7 +2606,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1e58a57223034f4a6862b467d4afb487b0e21463@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T185500Z
 DTEND:20261219T210000Z
 SUMMARY:Football · Football : Ligue des champions de la CAF (beIN SPORTS M
@@ -3051,7 +2624,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8a9fcc867c1b98eb0e3691333db27710ee09e451@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T193100Z
 DTEND:20261219T211300Z
 SUMMARY:Football · Leeds / Fulham (Canal+ Premier League)
@@ -3066,7 +2639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c9aed35828a88145e13e09ab9daaca20406d7550@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T195700Z
 DTEND:20261219T215500Z
 SUMMARY:Rugby · Stade Français Paris / Toulouse (Canal+ Live 1)
@@ -3083,7 +2656,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e12daf807de332c53486537417238519c4720250@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T200000Z
 DTEND:20261219T220000Z
 SUMMARY:Rugby · Rugby : Champions Cup (beIN SPORTS 3)
@@ -3101,7 +2674,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e2166d38acae9f644e3ac42ac606d9db51a6e763@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T210000Z
 DTEND:20261219T220000Z
 SUMMARY:Football · Tir sportif : Ligue des champions européenne (Eurospor
@@ -3117,7 +2690,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7091fe558dd7684d7f30bd2aec41d1205a59f3aa@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T211400Z
 DTEND:20261219T225600Z
 SUMMARY:Football · Bournemouth / Coventry City (Canal+ Premier League)
@@ -3132,7 +2705,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:094ade7cf77514f25e74f32afeeca8cd4faa6033@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T220000Z
 DTEND:20261219T230000Z
 SUMMARY:Football · Tir sportif : Ligue des champions européenne (Eurospor
@@ -3148,7 +2721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3e8bb0fc041bedbff12b91af020397d9cc7b2a56@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T220000Z
 DTEND:20261220T000000Z
 SUMMARY:Basket-ball · Basket-ball : Euroligue masculine (beIN SPORTS 3)
@@ -3166,7 +2739,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3ec1038b6dbf89dffdbfe71ee04c3711a89d5bb3@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T224500Z
 DTEND:20261220T002900Z
 SUMMARY:Football · Football : Premier League - Manchester City / Hull City
@@ -3185,7 +2758,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2f73e90010a2391c8b5949fac47391ced493d062@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T225500Z
 DTEND:20261220T010500Z
 SUMMARY:Basket-ball · Charlotte Hornets / Portland Trail Blazers (DAZN 2)
@@ -3203,7 +2776,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b1ffad9a43d5cca38c39b276e52a80f8be1a272@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T225700Z
 DTEND:20261220T003900Z
 SUMMARY:Football · Manchester City / Hull City (Canal+ Premier League)
@@ -3218,7 +2791,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7d0acc43d1a053f90665b8eadc3654448c04e2@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T230000Z
 DTEND:20261220T020000Z
 SUMMARY:MMA · MMA : KSW (RMC Sport 1)
@@ -3232,7 +2805,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:191f6ec21d3faaf8ad5dfb0f53a506d4f0d69bec@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261219T233900Z
 DTEND:20261220T013900Z
 SUMMARY:Rugby · Pau / Stade Français Paris (Canal+ Sport)
@@ -3246,7 +2819,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6539621ee69c5121263ba65d2f02ea279936874c@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T000000Z
 DTEND:20261220T030000Z
 SUMMARY:Hockey sur glace · Hockey sur glace : NHL (beIN SPORTS MAX 4)
@@ -3261,7 +2834,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7b2305a0d435dffe5dc32c19b35c000c62c19564@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T020000Z
 DTEND:20261220T050000Z
 SUMMARY:MMA · MMA : PFL (RMC Sport 1)
@@ -3275,8 +2848,23 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:40ca91720634c3ee2d9af312804bc5145741f4b0@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261220T064600Z
+DTEND:20261220T082800Z
+SUMMARY:Football · Leeds / Ipswich Town (Canal+ Foot)
+DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
+  journée. Leeds / Ipswich Town.
+LOCATION:Canal+ Foot
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:b46eaa37e1bc9f48067c75a96e4f652b6fac9081@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T072300Z
 DTEND:20261220T090500Z
 SUMMARY:Formule 1 · Formule 1 : Grand Prix d'Abu Dhabi (Canal+ Sport)
@@ -3291,8 +2879,23 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:c74d3b8bb2cf638e0ca351ba78cb222415068b74@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261220T082800Z
+DTEND:20261220T101200Z
+SUMMARY:Football · Manchester United / Coventry City (Canal+ Foot)
+DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
+  journée. Manchester United / Coventry City.
+LOCATION:Canal+ Foot
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:eadab4afbfd09ded444ff766d8ba179e00129793@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T094500Z
 DTEND:20261220T114500Z
 SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 1)
@@ -3306,8 +2909,23 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:4201c9277cdbaaaa8889ff166fb033099819da4f@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261220T101200Z
+DTEND:20261220T115500Z
+SUMMARY:Football · Nottingham / Brighton & Hove Albion (Canal+ Foot)
+DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
+  journée. Nottingham / Brighton &amp\; Hove Albion.
+LOCATION:Canal+ Foot
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:f1230a06436ddb18e314b5d42dcfaced0ccd8a3f@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T105100Z
 DTEND:20261220T123300Z
 SUMMARY:Rugby · Castres / Lyon (Canal+ Sport)
@@ -3321,7 +2939,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:34a36e5319d5e1c103200497f102beabf8108926@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T121100Z
 DTEND:20261220T121700Z
 SUMMARY:Football · Match of ze Day (Canal+)
@@ -3337,7 +2955,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:edcf18b370b901b2d04751cfa9bc80c102cf3aff@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T123300Z
 DTEND:20261220T141400Z
 SUMMARY:Rugby · Perpignan / Clermont-Auvergne (Canal+ Sport)
@@ -3351,7 +2969,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:343c7968d1452bcbffb1f2e9ba5e34b4c5b62af8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T130000Z
 DTEND:20261220T160000Z
 SUMMARY:Hockey sur glace · Hockey sur glace : NHL (beIN SPORTS MAX 8)
@@ -3365,8 +2983,23 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:e1717c4e8d804f2c3c07002d5db17e69d4a3cf7b@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261220T135500Z
+DTEND:20261220T160500Z
+SUMMARY:Football · Newcastle United / Sunderland (Canal+ Foot)
+DESCRIPTION:Football. Premier League. 14e journée. — Premier League. 14e
+  journée. Newcastle United / Sunderland.
+LOCATION:Canal+ Foot
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:3f0c7813e229311c263e39e6cc3e01fcc420d701@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T135500Z
 DTEND:20261220T155500Z
 SUMMARY:Football · Sunderland / Crystal Palace (Canal+ Live 2)
@@ -3381,7 +3014,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8dda0603f2dd69a7beb3baf25b26dc8a8008a82b@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T135500Z
 DTEND:20261220T155500Z
 SUMMARY:Football · Brighton & Hove Albion / Ipswich Town (Canal+ Live 3)
@@ -3396,7 +3029,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6f0fb9d3f2b1babce400985ef34237ebccb59738@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T135500Z
 DTEND:20261220T155500Z
 SUMMARY:Football · Nottingham Forest / Everton (Canal+ Live 4)
@@ -3414,7 +3047,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b0be7993cfb927b6ea438812530f7bf358eee185@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T135900Z
 DTEND:20261220T160100Z
 SUMMARY:Football · Multiplex (Canal+ Premier League)
@@ -3428,7 +3061,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:91d75ae78c43a9afa6ffe65da5f5ce5a6230f922@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T140000Z
 DTEND:20261220T160000Z
 SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 3)
@@ -3442,7 +3075,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7c1d0d96103d06dfa976e7e1d75da4f1efc328d8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T141400Z
 DTEND:20261220T155900Z
 SUMMARY:Rugby · Vannes / Bayonne (Canal+ Sport)
@@ -3456,7 +3089,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a99507959cb5cc96219c2ff415860b514a3fb04e@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T150000Z
 DTEND:20261220T170700Z
 SUMMARY:Football · Football : Premier League (Canal+)
@@ -3473,8 +3106,26 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:49b65db4abbe5ae2979dedcdad10388908180f6b@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261220T163000Z
+DTEND:20261220T182600Z
+SUMMARY:Football · Tottenham Hotspur / Arsenal (Canal+ Foot)
+DESCRIPTION:Football. Premier League. 14e journée. — Le très attendu No
+ rth London Derby entre Tottenham et Arsenal\, pour le compte de la 14e jou
+ rnée de Premier League\, oppose les deux grands rivaux du nord de Londres
+ \, dans l'enceinte ultra-moderne des Spurs. Un derby a priori déséquilib
+ ré entre des Gunners\, leaders du championnat e
+LOCATION:Canal+ Foot
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:e9f3daa5b662bcdb33373db6d73c4db09ddb1844@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T163000Z
 DTEND:20261220T182600Z
 SUMMARY:Football · Arsenal / Manchester United (Canal+ Live 1)
@@ -3489,7 +3140,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e718c1dfec86a8966fe07a4016fddfd57cd6a116@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T170000Z
 DTEND:20261220T184500Z
 SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 3)
@@ -3503,7 +3154,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1fb73d4672caaef9f1918e3e4cd872450f4dc4ee@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T172500Z
 DTEND:20261220T193600Z
 SUMMARY:Football · Football : Premier League (Canal+)
@@ -3521,7 +3172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bb5cfec3960292ed6505ccb95c46758a1fd3b2d9@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T180000Z
 DTEND:20261220T201000Z
 SUMMARY:Basket-ball · Basket-ball : Betclic Elite (La chaine l’Équipe)
@@ -3536,7 +3187,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2e0ddf8fd1435935861ccbe3efc28765db4e3e95@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T200000Z
 DTEND:20261220T220000Z
 SUMMARY:Basket-ball · Basket-ball : NCAA (beIN SPORTS MAX 6)
@@ -3554,7 +3205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f405d5fae3300071abe40732ec53cd288ed5ea98@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T200500Z
 DTEND:20261220T220300Z
 SUMMARY:Rugby · Bordeaux-Bègles / Pau (Canal+ Live 1)
@@ -3568,7 +3219,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:393fc4e5079c6cd88d84aee0073a071afe301a6e@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T203000Z
 DTEND:20261220T231500Z
 SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 3)
@@ -3583,7 +3234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:12facd7e01f075cccb2b1d9264cc1790e74dc6ba@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261220T215600Z
 DTEND:20261220T233800Z
 SUMMARY:Football · Nottingham Forest / Everton (Canal+ Premier League)
@@ -3596,8 +3247,158 @@ DESCRIPTION:Bientôt à la TV
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ecc4fe22f38b430419ab6592ba4ab91d9e39419a@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261220T230000Z
+DTEND:20261221T020000Z
+SUMMARY:MMA · MMA : PFL (RMC Sport 1)
+DESCRIPTION:Taylor Lapilus - Mitch McKee. PFL. PFL Lyon. Poids coqs.
+LOCATION:RMC Sport 1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2960a416f64e1a12f20d0d1ce3533f31063220c3@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261220T230000Z
+DTEND:20261221T014500Z
+SUMMARY:Basket-ball · Basket-ball : NBA (beIN SPORTS 1)
+DESCRIPTION:Miami Heat / Sacramento Kings. NBA. Saison régulière. — NBA
+ . Saison régulière. Miami Heat / Sacramento Kings.
+LOCATION:beIN SPORTS 1
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d68c85804c6a52093e6423c2184f83e9f1f2d7e9@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261221T003000Z
+DTEND:20261221T023000Z
+SUMMARY:Football · Football : Ligue 2 BKT (beIN SPORTS 2)
+DESCRIPTION:15e journée : Pau / Saint-Etienne — Retransmission d'une ren
+ contre disputée dans le cadre de la Ligue 2\, la deuxième division du ch
+ ampionnat de football professionnel en France\, créée en 1933 et placée
+  sous l'égide de la Ligue de football professionnel (LFP). Clubs relégu
+ és\, promus\, adeptes de l'ascenseur et pensio
+LOCATION:beIN SPORTS 2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:2d8418144739f0edf801e2a81a7ef903c21604af@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261221T093100Z
+DTEND:20261221T102400Z
+SUMMARY:MotoGP · Moto GP : Grand Prix de Valence - Grand Prix de Valence (
+ Canal+ Sport 360)
+DESCRIPTION:La saison de MotoGP 2026 s'est achevée à Valence avec la trad
+ itionnelle cérémonie de remise des trophées\, organisée après l'ultim
+ e Grand Prix du championnat. Une soirée de récompenses et d'émotions\, 
+ marquée notamment par le sacre de Marc Marquez\, le champion espagnol qui
+  tire sa 
+LOCATION:Canal+ Sport 360
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bf84e08bf974e0afa7d676474ba5afa6ec450a73@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261221T110000Z
+DTEND:20261221T130000Z
+SUMMARY:Football · Football : Ligue 2 BKT (beIN SPORTS 2)
+DESCRIPTION:15e journée : Metz / Reims — Retransmission d'une rencontre 
+ disputée dans le cadre de la Ligue 2\, la deuxième division du championn
+ at de football professionnel en France\, créée en 1933 et placée sous l
+ 'égide de la Ligue de football professionnel (LFP). Clubs relégués\, pr
+ omus\, adeptes de l'ascenseur et pensio
+LOCATION:beIN SPORTS 2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5813c964532d2698ba457cd3d4e07e7f4467a6fe@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261221T123500Z
+DTEND:20261221T173000Z
+SUMMARY:Fléchettes · Fléchettes : Championnat du monde PDC (La chaine l
+ ’Équipe)
+DESCRIPTION:Championnat du monde PDC. 2e tour.
+LOCATION:La chaine l’Équipe
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ee867152979842ddfb3898f178a662730886a380@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261221T144500Z
+DTEND:20261221T161500Z
+SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 2)
+DESCRIPTION:Tour principal. 1re journée. Groupe II : Pays-Bas / France —
+  Avec trois victoires en autant de rencontres dans le groupe E\, les Fran
+ çaises se sont brillamment qualifiées pour le tour principal de cet Euro
+  féminin. Elles entament cette seconde phase face aux Pays-Bas\, qui ont 
+ déjà connu la défaite au tour précédent.
+LOCATION:beIN SPORTS 2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:03d69af15fb4b9c3dc32fe90893d51f480324fd6@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261221T170000Z
+DTEND:20261221T184500Z
+SUMMARY:Handball · Handball : Euro féminin (beIN SPORTS 2)
+DESCRIPTION:Tour principal. 2e journée. Groupe II : Allemagne / France —
+  Retransmission d'un match de l'Euro féminin de handball. Cette compétit
+ ion placée sous l'égide de l'EHF se déroule généralement tous les deu
+ x ans\, et réunit les meilleures nations européennes qui y accèdent apr
+ ès des cycles de qualifications. La première édition a eu lieu en 1994
+LOCATION:beIN SPORTS 2
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:83ae40135a1cf9f850e406841ba221d157f391ca@programme-tv-sport
+DTSTAMP:20261213T132618Z
+DTSTART:20261221T195500Z
+DTEND:20261221T215600Z
+SUMMARY:Football · Chelsea / Aston Villa (Canal+ Foot)
+DESCRIPTION:Football. Premier League. 16e journée. — Premier League. 16e
+  journée. Chelsea / Aston Villa.
+LOCATION:Canal+ Foot
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT15M
+DESCRIPTION:Bientôt à la TV
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:64e69a186e1d88d61075112d32b2493eb311aa92@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T160000Z
 DTEND:20261222T180000Z
 SUMMARY:Basket-ball · Bahcesehir College Istanbul / BOSNA BH Telecom Saraj
@@ -3612,7 +3413,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:82e32fb1ca083b25b848a252b3858b1151dcfb78@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
 SUMMARY:Basket-ball · Besiktas Fuzul Istanbul / Fenerbahce Tarfin Istanbul
@@ -3627,7 +3428,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2d047b66c4cc4242b92343ca4d9014492bc8c714@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
 SUMMARY:Basket-ball · Lietkabelis Panevezys / Balkan Botevgrad (EuroLeague
@@ -3642,7 +3443,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b0b9afdc9dd8ea465cd31112a4f78e35ee38c0ca@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T170000Z
 DTEND:20261222T190000Z
 SUMMARY:Basket-ball · Neptunas Klaipeda / Buducnost VOLI Podgorica (EuroLe
@@ -3657,7 +3458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:518fbaaed09ada7a321aec8a385400137fd1191f@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T180000Z
 DTEND:20261222T200000Z
 SUMMARY:Basket-ball · Dolomiti Energia Trento / Cosea JL Bourg-en-Bresse (
@@ -3672,7 +3473,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08bf91c3e2dbc2a739f7ff1e8e259a3b6662ea35@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T180000Z
 DTEND:20261222T200000Z
 SUMMARY:Basket-ball · Slask Wroclaw / NINERS Chemnitz (EuroLeague TV)
@@ -3686,7 +3487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:95a03f3411445e39f40826009e84367760456994@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T180000Z
 DTEND:20261222T200000Z
 SUMMARY:Basket-ball · Aris Thessaloniki / Rostock Seawolves (EuroLeague TV
@@ -3701,7 +3502,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6b0739ebb5ad1634677798b1925426b532dfcf81@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T184500Z
 DTEND:20261222T204500Z
 SUMMARY:Basket-ball · Hapoel IBI Tel Aviv / Partizan Mozzart Bet Belgrade 
@@ -3716,7 +3517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:536ff4891f58f2161e467e7a360d7aec5446646c@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T190000Z
 DTEND:20261222T210000Z
 SUMMARY:Basket-ball · FC Bayern Munich / Olympiacos Piraeus (EuroLeague TV
@@ -3731,7 +3532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dd7cc6ce108c1767d08d0578908c7d45a23109b4@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T190000Z
 DTEND:20261222T210000Z
 SUMMARY:Basket-ball · LDLC ASVEL Villeurbanne / FC Barcelona (EuroLeague T
@@ -3746,7 +3547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b4329ec5bc7894d9be5b4dd108f0f70ff49fd31e@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T193000Z
 DTEND:20261222T213000Z
 SUMMARY:Basket-ball · Virtus Bologna / Real Madrid (EuroLeague TV)
@@ -3760,7 +3561,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b89bbaaa636cfe0eee495c9ab3daa687dad078e@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T193000Z
 DTEND:20261222T213000Z
 SUMMARY:Basket-ball · Recoletas Salud San Pablo Burgos / Baglietto Derthon
@@ -3775,7 +3576,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:646f4b487957eaaea3c4702b210f69718181127f@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261222T200000Z
 DTEND:20261222T220000Z
 SUMMARY:Basket-ball · Roma Basketball / Kids&Us Manresa (EuroLeague TV)
@@ -3789,7 +3590,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cea9740be37ff490e27f01638e4491135bea0974@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T160000Z
 DTEND:20261223T180000Z
 SUMMARY:Basket-ball · Dubai Basketball / Panathinaikos AKTOR Athens (EuroL
@@ -3804,7 +3605,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:00d0aee31383dc7b2fad34beb91ad6fcf5f1eb7a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T163000Z
 DTEND:20261223T183000Z
 SUMMARY:Basket-ball · Siauliai Basketball / Turk Telekom Ankara (EuroLeagu
@@ -3819,7 +3620,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:450aebbe1a50e9f3494eb62cdbb9cca2365a89aa@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T170000Z
 DTEND:20261223T190000Z
 SUMMARY:Basket-ball · Tofas Bursa / Napoli Basketball (EuroLeague TV)
@@ -3833,7 +3634,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9eb5bb19cbb58e4f0fd428fc88e7f12a4ee05095@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T170000Z
 DTEND:20261223T190000Z
 SUMMARY:Basket-ball · Riga Zelli / Hapoel Midtown Jerusalem (EuroLeague TV
@@ -3848,7 +3649,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1fc2c9f792cb30acb4ccecd9b27500f8d221667d@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T180000Z
 DTEND:20261223T200000Z
 SUMMARY:Basket-ball · Zalgiris Kaunas / Valencia Basket (EuroLeague TV)
@@ -3862,7 +3663,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1d15d7ffc1c4b6450e46fb4c268608fcaab841e9@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T180000Z
 DTEND:20261223T200000Z
 SUMMARY:Basket-ball · ratiopharm ulm / PAOK Thessaloniki (EuroLeague TV)
@@ -3876,7 +3677,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7bb725f411c52960e497434a178bf627e352a61b@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
 SUMMARY:Basket-ball · Crvena Zvezda Meridianbet Belgrade / Kosner Baskonia
@@ -3891,7 +3692,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ff520097505a75eda883604f494b05b943e9ad3a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
 SUMMARY:Basket-ball · Umana Reyer Venice / Maxima Roma (EuroLeague TV)
@@ -3905,7 +3706,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d7aec49ab38dcede11de4c3db049490a37439510@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T190000Z
 DTEND:20261223T210000Z
 SUMMARY:Basket-ball · Le Mans Sarthe Basket / Cedevita Olimpija Ljubljana 
@@ -3920,7 +3721,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fbb700fa5088092814c2a925dbb3ebe07541ab19@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T190500Z
 DTEND:20261223T210500Z
 SUMMARY:Basket-ball · Maccabi Rapyd Tel Aviv / Anadolu Efes Istanbul (Euro
@@ -3935,7 +3736,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:89fc7bfc8731615c759b7666aeb48a0f97bb7cde@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T193000Z
 DTEND:20261223T213000Z
 SUMMARY:Basket-ball · Armani Olimpia Milan / Paris Basketball (EuroLeague 
@@ -3950,7 +3751,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:21c9b8a8458dc06594835bcbbf0a28bcf52e809d@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T193000Z
 DTEND:20261223T213000Z
 SUMMARY:Basket-ball · London Lions / U-BT Cluj-Napoca (EuroLeague TV)
@@ -3964,7 +3765,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:af9ab37c8bc6cb769b2680d50a93b1125083cd95@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261223T200000Z
 DTEND:20261223T220000Z
 SUMMARY:Basket-ball · La Laguna Tenerife / Skyliners Frankfurt (EuroLeague
@@ -3979,7 +3780,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c05e0b2a4fba6cd631bbb84929c8d7082dbd474b@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T163000Z
 DTEND:20261229T183000Z
 SUMMARY:Basket-ball · Turk Telekom Ankara / London Lions (EuroLeague TV)
@@ -3993,7 +3794,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e5de2ebd8bfa27d3a27184a57ec2fdb71ea9d464@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T174500Z
 DTEND:20261229T194500Z
 SUMMARY:Basket-ball · Fenerbahce Tarfin Istanbul / Panathinaikos AKTOR Ath
@@ -4008,7 +3809,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:55e1be85b447417e6ff7fa810027237b683d8b40@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T180000Z
 DTEND:20261229T200000Z
 SUMMARY:Basket-ball · Buducnost VOLI Podgorica / Dolomiti Energia Trento (
@@ -4023,7 +3824,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d7dd07a186764190ad48960fd2790cc4a472900a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T183000Z
 DTEND:20261229T203000Z
 SUMMARY:Basket-ball · PAOK Thessaloniki / Bahcesehir College Istanbul (Eur
@@ -4038,7 +3839,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:196222e346e217f2a55116eec4b4799210043532@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T183000Z
 DTEND:20261229T203000Z
 SUMMARY:Basket-ball · Cosea JL Bourg-en-Bresse / NINERS Chemnitz (EuroLeag
@@ -4053,7 +3854,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:49cf78e3524ee44401826a72a543d7c54dc9a0a6@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T190000Z
 DTEND:20261229T210000Z
 SUMMARY:Basket-ball · Hapoel IBI Tel Aviv / Maccabi Rapyd Tel Aviv (EuroLe
@@ -4068,7 +3869,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cc4cf89159508d08d34ab9dec075b48e946e90f0@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T190000Z
 DTEND:20261229T210000Z
 SUMMARY:Basket-ball · Umana Reyer Venice / La Laguna Tenerife (EuroLeague 
@@ -4083,7 +3884,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d0f38a5e99fb91ac142df4d4c3321c6e6b70d1fc@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T190000Z
 DTEND:20261229T210000Z
 SUMMARY:Basket-ball · Rostock Seawolves / Baglietto Derthona Tortona (Euro
@@ -4098,7 +3899,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1f58b5ca2806477b769a433a6f2b3f2d44a29901@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T193000Z
 DTEND:20261229T213000Z
 SUMMARY:Basket-ball · Kosner Baskonia Vitoria-Gasteiz / Valencia Basket (E
@@ -4113,7 +3914,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:95640b1c3d3cab2f11b3a17377e1d2ab396f3bf4@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T193000Z
 DTEND:20261229T213000Z
 SUMMARY:Basket-ball · Kids&Us Manresa / Balkan Botevgrad (EuroLeague TV)
@@ -4127,7 +3928,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a05704663d3457def2a06b01dd25729f6aca9d01@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T193000Z
 DTEND:20261229T213000Z
 SUMMARY:Basket-ball · Maxima Roma / Siauliai Basketball (EuroLeague TV)
@@ -4141,7 +3942,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a73420620867bd55962275ea4579edce4e653673@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T194500Z
 DTEND:20261229T214500Z
 SUMMARY:Basket-ball · Partizan Mozzart Bet Belgrade / Zalgiris Kaunas (Eur
@@ -4156,7 +3957,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0693fe763d9a11e7031ecf9f7a6e2cd930d58d09@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261229T200000Z
 DTEND:20261229T220000Z
 SUMMARY:Basket-ball · Real Madrid / Dubai Basketball (EuroLeague TV)
@@ -4170,7 +3971,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7e120a2e7f82d7e17af78d59070497c0e564d277@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T170000Z
 DTEND:20261230T190000Z
 SUMMARY:Basket-ball · Tofas Bursa / Slask Wroclaw (EuroLeague TV)
@@ -4184,7 +3985,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7d6f3fc4167543a20034fa6c5e3348c3b2db29af@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T170000Z
 DTEND:20261230T190000Z
 SUMMARY:Basket-ball · U-BT Cluj-Napoca / Skyliners Frankfurt (EuroLeague T
@@ -4199,7 +4000,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a88560cf031eb2b0eb8bbec8b848d1f3756e4450@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T170000Z
 DTEND:20261230T190000Z
 SUMMARY:Basket-ball · Riga Zelli / Recoletas Salud San Pablo Burgos (EuroL
@@ -4214,7 +4015,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1961cc193ebab310ed15b208dc0f76cb1cf7fa1a@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T173000Z
 DTEND:20261230T193000Z
 SUMMARY:Basket-ball · Anadolu Efes Istanbul / FC Barcelona (EuroLeague TV)
@@ -4228,7 +4029,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3b34f4c224301aa00b8e6230ebfe95cd771507cc@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T173000Z
 DTEND:20261230T193000Z
 SUMMARY:Basket-ball · Cedevita Olimpija Ljubljana / Aris Thessaloniki (Eur
@@ -4243,7 +4044,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:99b320795250463a52f11ed8a0b142d99179db9d@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T180000Z
 DTEND:20261230T200000Z
 SUMMARY:Basket-ball · ratiopharm ulm / Lietkabelis Panevezys (EuroLeague T
@@ -4258,7 +4059,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9ef453a7a76ae47616bef4745e9bd5ba0e12d444@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T183000Z
 DTEND:20261230T203000Z
 SUMMARY:Basket-ball · BOSNA BH Telecom Sarajevo / Roma Basketball (EuroLea
@@ -4273,7 +4074,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:68fcd196b2034dba9a250aef090be23fa13303f9@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T190000Z
 DTEND:20261230T210000Z
 SUMMARY:Basket-ball · FC Bayern Munich / Besiktas Fuzul Istanbul (EuroLeag
@@ -4288,7 +4089,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4324e15aa71699dceb2e256fddf6c9a8fb9831e8@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T190000Z
 DTEND:20261230T210000Z
 SUMMARY:Basket-ball · LDLC ASVEL Villeurbanne / Olympiacos Piraeus (EuroLe
@@ -4303,7 +4104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1f28a8b4ceb59a8f1c8ce7ef49f525f4f2575052@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T190000Z
 DTEND:20261230T210000Z
 SUMMARY:Basket-ball · Napoli Basketball / Neptunas Klaipeda (EuroLeague TV
@@ -4318,7 +4119,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f7c38afc023480d5d9baf05bfa5ef1fc20ae9374@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T190000Z
 DTEND:20261230T210000Z
 SUMMARY:Basket-ball · Hapoel Midtown Jerusalem / Le Mans Sarthe Basket (Eu
@@ -4333,7 +4134,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b98d9af7d5ee3612423ad1f0074392237cbc9e85@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T193000Z
 DTEND:20261230T213000Z
 SUMMARY:Basket-ball · Virtus Bologna / Armani Olimpia Milan (EuroLeague TV
@@ -4348,7 +4149,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f9ca4fbfc97f2bf9db36fcfa5354ee85b7bbdc4f@programme-tv-sport
-DTSTAMP:20261213T000638Z
+DTSTAMP:20261213T132618Z
 DTSTART:20261230T194500Z
 DTEND:20261230T214500Z
 SUMMARY:Basket-ball · Paris Basketball / Crvena Zvezda Meridianbet Belgrad
